@@ -1,0 +1,15 @@
+Member,Tier,Options,Grout litres,Grout kg,Bags of 20 kg
+Bridge,A,1 2 3 4,12.55,28.2,1.14
+Column L,A,1 2 3 4,6.81,15.3,0.62
+Column R,A,1 2 3 4,6.81,15.3,0.62
+Y beam L,B,2 4,11.49,25.8,1.04
+Y beam R,B,2 4,11.49,25.8,1.04
+Screw spine,B,2 4,11.71,26.3,1.06
+Base tie 3,C,3 4,8.66,19.5,0.79
+Base tie 4,C,3 4,8.66,19.5,0.79
+Base tie 1,D,4,5.45,12.3,0.5
+Base tie 2,D,4,5.45,12.3,0.5
+Option 1: Bridge and columns,A,1,26.2,59.0,2.4
+"Option 2: Bridge, columns, Y beams and spine",AB,2,60.9,137.0,5.5
+"Option 3: Bridge, columns and base ties 3 and 4",AC,3,43.5,98.0,4.0
+Option 4: Every tube,ABCD,4,89.1,200.0,8.1

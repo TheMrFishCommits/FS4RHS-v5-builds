@@ -1,0 +1,86 @@
+{
+ "matched_features": 3585,
+ "neutral": {
+  "boolean_ms": 134977.807,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 575,
+  "count": 0,
+  "interferences": [],
+  "ms": 24037.907,
+  "pairs_candidate": 1287,
+  "pairs_cleared": 341,
+  "pairs_excluded": 0,
+  "pairs_intersected": 946,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+   {
+    "a": "Chain lower run",
+    "b": "Chain return",
+    "boolean_ms": 18960.844,
+    "ms": 18960.848,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Chain return",
+    "b": "Chain upper run",
+    "boolean_ms": 12068.373,
+    "ms": 12068.377,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam L",
+    "b": "Screw spine",
+    "boolean_ms": 4385.399,
+    "ms": 4385.401,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam R",
+    "b": "Screw spine",
+    "boolean_ms": 4149.621,
+    "ms": 4149.623,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Column R",
+    "b": "Bridge",
+    "boolean_ms": 2407.362,
+    "ms": 2407.367,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 1",
+    "b": "Y beam R",
+    "boolean_ms": 2287.423,
+    "ms": 2287.428,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 4",
+    "b": "Column R",
+    "boolean_ms": 2160.853,
+    "ms": 2160.855,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 2",
+    "b": "Y beam R",
+    "boolean_ms": 1972.621,
+    "ms": 1972.627,
+    "tessellate_ms": 0.0
+   }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 24,
+  "truncated": false,
+  "unchecked": []
+ },
+ "sha256": {
+  "steel12.sc": "c29288f6ecc4a433a43bf9c878beccdbcfba5bfdb621b791f19d572a61b561b4",
+  "steel12.step": "b655f0510cf3c0c5a04927d2c33b83ddb4f9f341c6992675eafb8e7ece1e242c",
+  "steel12.json": "50db4041ed9fdc138f2689b5378ff3b4b5f5b7614bfbe716b5e76c4e23db6efe",
+  "steel12-sweep.json": "6d42723e260f6893e8b7b21558f753f91ed8cb0cb4173c43ee61affca22239b0"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "matched_features": 3590,
+ "neutral": {
+  "boolean_ms": 128367.404,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 583,
+  "count": 0,
+  "interferences": [],
+  "ms": 22505.112,
+  "pairs_candidate": 1305,
+  "pairs_cleared": 349,
+  "pairs_excluded": 0,
+  "pairs_intersected": 956,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+   {
+    "a": "Chain lower run",
+    "b": "Chain return",
+    "boolean_ms": 17445.976,
+    "ms": 17445.98,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Chain return",
+    "b": "Chain upper run",
+    "boolean_ms": 9665.017,
+    "ms": 9665.023,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam L",
+    "b": "Screw spine",
+    "boolean_ms": 4962.486,
+    "ms": 4962.491,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam R",
+    "b": "Screw spine",
+    "boolean_ms": 4354.52,
+    "ms": 4354.522,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 1",
+    "b": "Y beam R",
+    "boolean_ms": 2915.636,
+    "ms": 2915.639,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 4",
+    "b": "Column R",
+    "boolean_ms": 2713.884,
+    "ms": 2713.886,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 3",
+    "b": "Y beam R",
+    "boolean_ms": 2562.935,
+    "ms": 2562.938,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 1",
+    "b": "Y beam L",
+    "boolean_ms": 2318.347,
+    "ms": 2318.349,
+    "tessellate_ms": 0.0
+   }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 24,
+  "truncated": false,
+  "unchecked": []
+ },
+ "sha256": {
+  "zbar12.sc": "a313b7316471c6fb5243625e7a086213c61669e4316ac012384c10ddd0424505",
+  "zbar12.step": "098300499350547ebad51a7cdf8a498bd0993867d748f4ae9336cc6a94c1cf88",
+  "zbar12.json": "11d5234ac35e3d76fd5eef22161e5c182dd9092724d5ac31b146a9007579e6c3",
+  "zbar12-sweep.json": "242d757df8bfbe2e4760f6f8a2093e5f149eb2763e3b2eaa0154240c8cde8a85"
+ }
+}
