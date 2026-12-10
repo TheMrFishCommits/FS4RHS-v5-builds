@@ -93,7 +93,9 @@ def stage_label(a):
             "bearer": "table", "slat": "table", "workpiece": "table", "Y nut": "table", "slat foot": "table"}.get(a, a)
 
 
-def modes(A, count=8):
+def modes(A, count=8, raw=False):
+    """The lowest `count` resonances of an Assembly's model, each with the part that carries most of the moving
+    mass and the direction the tool moves relative to the work (raw: also the unrounded frequency, hz_raw)."""
     m = A.m
     if not hasattr(m, "K"):
         A.solve()
@@ -113,6 +115,8 @@ def modes(A, count=8):
         share = {g: round(v/tot, 3) for g, v in sorted(ke.items(), key=lambda kv: -kv[1]) if v/tot > .05}
         out.append(dict(hz=round(float(freq[k]), 1), moving=share, tool_dir=direction,
                         tool_share=round(float(np.linalg.norm(rel)/max(np.abs(u[:, :3]).max(), 1e-30)), 3), main=part))
+        if raw:
+            out[-1]["hz_raw"] = float(freq[k])
     return out
 
 
@@ -130,7 +134,7 @@ def run(quick=False, stages=STAGES):
             C = A.solve()
             # payload sag: extra load at the workpiece
             f = A.m.load_vector([(A.work, [0, 0, -PAYLOAD*1e-3*9810.0, 0, 0, 0])])
-            u = A.m.expand(np.linalg.solve(A.m.K, f))
+            u = A.m.expand(A.m.solve(f))
             pay = (u[A.tip] - u[A.work])
             row = dict(pose=pose, C=(C*1e5).round(4).tolist(), k=[round(1/C[j, j]/1000, 3) for j in range(3)],
                        gravity=dict(d=(A.gravity_rel[:3]*1000).round(3).tolist(), rot=(A.gravity_rel[3:]*1e6).round(2).tolist()),
@@ -176,11 +180,40 @@ def run(quick=False, stages=STAGES):
     return res
 
 
-def grout_kg():
+def grout_kg(wall_t=5.0):
+    """kg of grout per fill, from grout/grout-volumes.csv (cores drawn inside 5 mm walls). Another wall_t adds to each
+    tube the change in its core's section (150 x 100 outside, inside radius 1.5 t as machine.rhs_section) times the
+    tube's length (rhs-cut-list.csv), at grout/build_grout.py's 2.25 kg/L; the sleeves and caps are left as drawn."""
     import csv
     with (HERE.parent/"grout"/"grout-volumes.csv").open(newline="") as f:
         rows = {r["Member"]: float(r["Grout kg"]) for r in csv.DictReader(f)}
+    if wall_t != 5.0:
+        core = lambda t: (150 - 2*t)*(100 - 2*t) - (4 - pi)*(1.5*t)**2
+        with (HERE.parent/"rhs-cut-list.csv").open(newline="") as f:
+            length = {r["Member"]: float(r["Cut length mm"]) for r in csv.DictReader(f)}
+        rows = {m: kg + (core(wall_t) - core(5.0))*length[m]*2.25e-6 if m in length else kg for m, kg in rows.items()}
     return {o: round(sum(rows[m] for m in members)) for o, (members, _) in GROUT.items()}
+
+
+def summary_measure(B, raw=False):
+    """One summary row's figures for a Build (Build(stage, grout=...) or Build.from_code(code)): stiffness at the
+    ten SUMMARY poses, the first mode on a rigid bench and the bounce on the stand (raw: the unrounded values)."""
+    ks, kraw = {}, {}
+    for pose in SUMMARY:
+        kraw[pose] = [1/c/1000 for c in np.diag(Assembly(B, pose).solve())]
+        ks[pose] = [round(v, 3) for v in kraw[pose]]
+    rigid = modes(Assembly(B, (0.0, 0.0, 0.0), stand=1e4), 2, raw=raw)
+    bounce = modes(Assembly(B, (0.0, 0.0, 0.0)), 1, raw=raw)
+    between = [k for p, k in ks.items() if p[1] == 0.0]
+    r = dict(centre=ks[(0.0, 0.0, 0.0)],
+             between=[min(k[j] for k in between) for j in range(3)],
+             weakest=[min(k[j] for k in ks.values()) for j in range(3)],
+             mode1=rigid[0]["hz"], mode1_part=rigid[0]["main"], mode1_dir=rigid[0]["tool_dir"],
+             stand_hz=bounce[0]["hz"])
+    if raw:
+        r["raw"] = dict(poses={str(p): k for p, k in kraw.items()}, modes=[m["hz_raw"] for m in rigid],
+                        stand_hz=bounce[0]["hz_raw"])
+    return r
 
 
 def summary_rows(t0, stages=STAGES):
@@ -188,22 +221,14 @@ def summary_rows(t0, stages=STAGES):
     kg = grout_kg()
     for stage in stages:
         for opt, (members, text) in GROUT.items():
-            B = Build(stage, grout=members)
-            ks = {}
-            for pose in SUMMARY:
-                ks[pose] = [round(1/c/1000, 3) for c in np.diag(Assembly(B, pose).solve())]
-            rigid = modes(Assembly(B, (0.0, 0.0, 0.0), stand=1e4), 2)
-            bounce = modes(Assembly(B, (0.0, 0.0, 0.0)), 1)
-            between = [k for p, k in ks.items() if p[1] == 0.0]
+            s = summary_measure(Build(stage, grout=members))
             out.append(dict(stage=stage, build=NAMES[stage], fill=opt, fill_text=text, grout_kg=kg[opt],
-                            centre=ks[(0.0, 0.0, 0.0)],
-                            between=[min(k[j] for k in between) for j in range(3)],
-                            weakest=[min(k[j] for k in ks.values()) for j in range(3)],
-                            mode1=rigid[0]["hz"], mode1_part=rigid[0]["main"], mode1_dir=rigid[0]["tool_dir"],
-                            stand_hz=bounce[0]["hz"],
+                            centre=s["centre"], between=s["between"], weakest=s["weakest"],
+                            mode1=s["mode1"], mode1_part=s["mode1_part"], mode1_dir=s["mode1_dir"],
+                            stand_hz=s["stand_hz"],
                             comment=COMMENTS[stage] + " " + text + (f" ({kg[opt]} kg)." if opt else ".")))
             print(f"summary {stage:9s} fill {opt}: centre {out[-1]['centre']} weakest {out[-1]['weakest']} "
-                  f"mode {rigid[0]['hz']} Hz ({time.time() - t0:.0f} s)", flush=True)
+                  f"mode {s['mode1']} Hz ({time.time() - t0:.0f} s)", flush=True)
     return out
 
 

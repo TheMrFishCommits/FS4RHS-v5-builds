@@ -1,74 +1,74 @@
 {
- "matched_features": 4220,
+ "matched_features": 4237,
  "neutral": {
-  "boolean_ms": 94146.873,
+  "boolean_ms": 144406.395,
   "budget_exceeded": false,
   "budget_s": 240.0,
-  "checked": 640,
+  "checked": 637,
   "count": 0,
   "interferences": [],
-  "ms": 14441.855,
-  "pairs_candidate": 1448,
-  "pairs_cleared": 381,
+  "ms": 17728.674,
+  "pairs_candidate": 1442,
+  "pairs_cleared": 383,
   "pairs_excluded": 0,
-  "pairs_intersected": 1067,
+  "pairs_intersected": 1059,
   "pairs_not_checked": 0,
   "skipped_pairs": 0,
   "slowest": [
    {
     "a": "Chain lower run",
     "b": "Chain return",
-    "boolean_ms": 9731.963,
-    "ms": 9731.969,
+    "boolean_ms": 12073.82,
+    "ms": 12073.827,
     "tessellate_ms": 0.0
    },
    {
     "a": "Chain return",
     "b": "Chain upper run",
-    "boolean_ms": 6627.154,
-    "ms": 6627.159,
+    "boolean_ms": 8578.408,
+    "ms": 8578.414,
     "tessellate_ms": 0.0
    },
    {
     "a": "Y beam L",
     "b": "Screw spine",
-    "boolean_ms": 3712.131,
-    "ms": 3712.137,
-    "tessellate_ms": 0.0
-   },
-   {
-    "a": "Y beam R",
-    "b": "Y plate",
-    "boolean_ms": 2961.307,
-    "ms": 2961.31,
+    "boolean_ms": 5402.718,
+    "ms": 5402.726,
     "tessellate_ms": 0.0
    },
    {
     "a": "Y beam R",
     "b": "Screw spine",
-    "boolean_ms": 2917.887,
-    "ms": 2917.893,
+    "boolean_ms": 4924.114,
+    "ms": 4924.12,
     "tessellate_ms": 0.0
    },
    {
-    "a": "Screw spine",
+    "a": "Y beam R",
     "b": "Y plate",
-    "boolean_ms": 1776.733,
-    "ms": 1776.736,
+    "boolean_ms": 3667.636,
+    "ms": 3667.64,
     "tessellate_ms": 0.0
    },
    {
     "a": "Column R",
     "b": "Bridge",
-    "boolean_ms": 1740.086,
-    "ms": 1740.091,
+    "boolean_ms": 2216.727,
+    "ms": 2216.731,
     "tessellate_ms": 0.0
    },
    {
-    "a": "Base tie 1",
+    "a": "Screw spine",
+    "b": "Y plate",
+    "boolean_ms": 2133.561,
+    "ms": 2133.566,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Base tie 4",
     "b": "Y beam R",
-    "boolean_ms": 1136.627,
-    "ms": 1136.631,
+    "boolean_ms": 1805.595,
+    "ms": 1805.6,
     "tessellate_ms": 0.0
    }
   ],
@@ -78,16 +78,16 @@
   "unchecked": []
  },
  "sha256": {
-  "zbar12-P-SL-Y1-X1.sc": "fe11544ad96b6a9c38e09e7301a4f0132ee4ebd554043c809e6ea2a7a6359e9e",
-  "zbar12-P-SL-Y1-X1.json": "3536a9c30e9f8f589fc9dd2aa58ca45da05b6d1649b2de3e04ed4eb369441948",
-  "zbar12-P-SL-Y1-X1-sweep.json": "d757162e201affe556d35dd11c5e7c1f94eac09a55a9b075d10891060eecd28f"
+  "zbar12-P-SL-Y1-X1.sc": "424e70edf9d985a724af20571ad623ef620b1923b6f9aa141c0f17796e3aa858",
+  "zbar12-P-SL-Y1-X1.json": "baff989e8cf2f534e8044d852288936ccf22aafef2c232799d56c10b3536c640",
+  "zbar12-P-SL-Y1-X1-sweep.json": "f543b09c65ca0d7ae17244a0719b936bbdfc67d8db1dac191509315ed0addd63"
  },
  "stage": "zbar12-P-SL-Y1-X1",
  "configuration": "M-12-P-P-Z-G1-SL-Y1-X1",
  "option_row": "11",
  "option_key": "c1platex",
  "option_name": "Config 1, Y plate and X plate",
- "body_count": 640,
+ "body_count": 637,
  "soft_z_limit": {
   "liftz": -54,
   "mechanical": -60,
@@ -185,12 +185,12 @@
   },
   "drilling": {
    "ok": true,
-   "wall_stations": 303,
+   "wall_stations": 305,
    "map_rows": 254,
-   "plate_rows": 49,
+   "plate_rows": 51,
    "plate_rows_by_purpose": {
     "Y plate fixing M5": 41,
-    "X plate fixing M5": 8
+    "X plate fixing M5": 10
    },
    "file": "zbar12-P-SL-Y1-X1-drill-rows.csv"
   },
@@ -361,11 +361,58 @@
     601.0
    ]
   },
+  "setter": {
+   "ok": true,
+   "gauge_tool_offset_y_mm": 0.0,
+   "tool_edge_to_button_edge_mm": 7.21,
+   "setter_y": [
+    26.0,
+    20.0
+   ],
+   "bolts_through_seat_holes": true,
+   "heel_shim_margin_on_seat_mm": {
+    "Setter heel shim -1": 2.606,
+    "Setter heel shim 1": 2.606
+   },
+   "bolt_to_web_mm": {
+    "Setter clamp bolt -1": 23.708,
+    "Setter clamp bolt 1": 11.708,
+    "Setter heel bolt -1": 36.394,
+    "Setter heel bolt 1": 24.394
+   },
+   "nearest": [
+    {
+     "setter": "Setter retaining washer 1",
+     "other": "Metal bearer 100 L",
+     "mm": 22.732
+    },
+    {
+     "setter": "Setter heel bolt -1",
+     "other": "Y plate",
+     "mm": 24.476
+    },
+    {
+     "setter": "Setter heel bolt 1",
+     "other": "Y plate",
+     "mm": 24.476
+    },
+    {
+     "setter": "Setter heel bolt 1",
+     "other": "Metal bearer 100 L",
+     "mm": 27.293
+    },
+    {
+     "setter": "Setter heel bolt -1",
+     "other": "Y beam L",
+     "mm": 27.892
+    }
+   ]
+  },
   "sweep": {
    "ok": true,
    "poses": 217,
-   "bodies": 640,
-   "seconds": 117.7,
+   "bodies": 637,
+   "seconds": 218.3,
    "contacts": [
     {
      "pair": [
@@ -412,11 +459,12 @@
      "carriage_proxy_gap_at_trip": 3.0
     }
    ],
-   "error": null
+   "error": null,
+   "checked_as": "spaced12"
   },
   "y_stops": {
    "ok": true,
-   "checked_pairs": 7602,
+   "checked_pairs": 7566,
    "slide_configurations": 72,
    "intersections": [],
    "lane_hits": [],
@@ -452,11 +500,6 @@
     "Y": 28,
     "Z": 12
    },
-   "zbar12_rail_screws": {
-    "X": 32,
-    "Y": 28,
-    "Z": 12
-   },
    "rail_screw_lengths": [
     {
      "layer": "y_plate",
@@ -473,17 +516,22 @@
      "qty": 32
     }
    ],
-   "layer_screws_held_back": 49,
-   "inserted": 691,
-   "unclassified": []
+   "layer_screws_held_back": 51,
+   "inserted": 693,
+   "unclassified": [],
+   "zbar12_rail_screws": {
+    "X": 32,
+    "Y": 28,
+    "Z": 12
+   }
   },
   "neutral": {
    "ok": true,
    "interferences": 0,
-   "bodies_checked": 640,
+   "bodies_checked": 637,
    "budget_s": 240.0,
-   "ms": 14441.855,
-   "matched_features": 4220
+   "ms": 17728.674,
+   "matched_features": 4237
   },
   "regression": {
    "ok": true,
@@ -1131,8 +1179,8 @@
    "plate": {
     "name": "X plate",
     "x": [
-     -570.0,
-     330.0
+     -632.0,
+     408.0
     ],
     "y": [
      196.0,
@@ -1141,7 +1189,44 @@
     "z": [
      448.0,
      598.0
-    ]
+    ],
+    "joint_x": 268.0,
+    "pieces": [
+     {
+      "body": "X plate",
+      "x": [
+       -632.0,
+       268.0
+      ],
+      "length": 900.0,
+      "holes": 32,
+      "fixings": [
+       -540.0,
+       -420.0,
+       -300.0,
+       -180.0,
+       -60.0,
+       60.0,
+       180.0,
+       246.0
+      ]
+     },
+     {
+      "body": "X plate end piece",
+      "x": [
+       268.0,
+       408.0
+      ],
+      "length": 140.0,
+      "holes": 8,
+      "fixings": [
+       290.0,
+       326.0
+      ]
+     }
+    ],
+    "joint": "butt joint at X 268, between the rail screws at X 240 and 300, 25.25 mm of steel from the nearest clearance hole; the rails cross it: both pieces are screwed down, then the two rail bands are faced (or lapped) across the joint in one pass, step under 0.02 mm",
+    "change": "44: the whole bridge front, two pieces, no packs (owner, 10 Dec 2026)"
    },
    "moved": {
     "head": 141,
@@ -1215,98 +1300,7 @@
      257.0
     ]
    },
-   "packs": {
-    "X BF pack": {
-     "x": [
-      -613.0,
-      -593.0
-     ],
-     "y": [
-      196.0,
-      202.0
-     ],
-     "z": [
-      493.0,
-      553.0
-     ],
-     "holes": 2
-    },
-    "X MBA pack": {
-     "x": [
-      346.0,
-      408.0
-     ],
-     "y": [
-      196.0,
-      202.0
-     ],
-     "z": [
-      490.5,
-      555.5
-     ],
-     "holes": 4
-    },
-    "X rail pack -1 L": {
-     "x": [
-      -620.0,
-      -570.0
-     ],
-     "y": [
-      196.0,
-      202.0
-     ],
-     "z": [
-      460.0,
-      480.0
-     ],
-     "holes": 1
-    },
-    "X rail pack -1 R": {
-     "x": [
-      330.0,
-      380.0
-     ],
-     "y": [
-      196.0,
-      202.0
-     ],
-     "z": [
-      460.0,
-      480.0
-     ],
-     "holes": 1
-    },
-    "X rail pack 1 L": {
-     "x": [
-      -620.0,
-      -570.0
-     ],
-     "y": [
-      196.0,
-      202.0
-     ],
-     "z": [
-      566.0,
-      586.0
-     ],
-     "holes": 1
-    },
-    "X rail pack 1 R": {
-     "x": [
-      330.0,
-      380.0
-     ],
-     "y": [
-      196.0,
-      202.0
-     ],
-     "z": [
-      566.0,
-      586.0
-     ],
-     "holes": 1
-    }
-   },
+   "packs": {},
    "screw_changes": [
     {
      "screw": "X BF foot",
@@ -1362,44 +1356,19 @@
      "body": "X plate"
     },
     {
-     "item": "Steel pack 20 x 60 x 6",
+     "item": "Steel plate 140 x 150 x 6",
      "qty": 1,
-     "body": "X BF pack"
-    },
-    {
-     "item": "Steel pack 62 x 65 x 6",
-     "qty": 1,
-     "body": "X MBA pack"
-    },
-    {
-     "item": "Steel pack 50 x 20 x 6",
-     "qty": 1,
-     "body": "X rail pack -1 L"
-    },
-    {
-     "item": "Steel pack 50 x 20 x 6",
-     "qty": 1,
-     "body": "X rail pack -1 R"
-    },
-    {
-     "item": "Steel pack 50 x 20 x 6",
-     "qty": 1,
-     "body": "X rail pack 1 L"
-    },
-    {
-     "item": "Steel pack 50 x 20 x 6",
-     "qty": 1,
-     "body": "X rail pack 1 R"
+     "body": "X plate end piece"
     },
     {
      "item": "Countersunk screw ISO 10642 M5 x 16",
-     "qty": 8,
+     "qty": 10,
      "note": "flush in the plate on Z 523, into new M5 taps in the bridge front wall, tips 5 mm past the inside face"
     }
    ],
    "rail_holes": {
-    "plate": 30,
-    "packs": 4
+    "plate": 34,
+    "packs": 0
    },
    "drill_rows": [
     [
@@ -1482,7 +1451,29 @@
     [
      "Bridge",
      "front",
-     300.0,
+     246.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     290.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     326.0,
      202.0,
      523.0,
      "Y",
@@ -1517,15 +1508,47 @@
    "setter": {
     "button_diameter": 20.42,
     "gauge_tool_diameter": 6.0,
-    "offset_y_mm": -6.0,
-    "tool_edge_to_button_edge_mm": 1.21,
+    "offset_y_mm": 0.0,
+    "tool_edge_to_button_edge_mm": 7.21,
     "setter_x": -269.0,
-    "note": "the setter stays; the gauge tool lands off the button centre by the offset"
+    "setter_y": [
+     26.0,
+     20.0
+    ],
+    "moved_y_mm": -6.0,
+    "moved_bodies": [
+     "Setter button",
+     "Setter clamp bolt -1",
+     "Setter clamp bolt 1",
+     "Setter fixed cable outlet",
+     "Setter foot",
+     "Setter heel bolt -1",
+     "Setter heel bolt 1",
+     "Setter heel shim -1",
+     "Setter heel shim 1",
+     "Setter housing",
+     "Setter retaining washer -1",
+     "Setter retaining washer 1"
+    ],
+    "bracket_features_moved": [
+     "seat 70 round",
+     "seat to the clamps 27 x 114",
+     "4 clamp holes 6.6"
+    ],
+    "bracket_stays": [
+     "back plate",
+     "web",
+     "curved underside",
+     "4 side holes",
+     "4 bracket fixings",
+     "Y beam L holes (drill map unchanged)"
+    ],
+    "note": "change 43: the setter and the bracket's seat move 6 mm forward with the head, so the gauge tool lands on the button centre; the bracket's back plate, web and fixings and the beam holes stay"
    }
   }
  },
  "fasteners": {
-  "inserted": 691,
+  "inserted": 693,
   "rail_screw_corrections": [
    {
     "layer": "y_plate",
@@ -1548,26 +1571,6 @@
   {
    "stage": "zbar12-P-SL-Y1-X1",
    "assembly": "Option parts",
-   "item": "X BF pack",
-   "spec": "Steel 60 x 20 x 6",
-   "qty": 1,
-   "status": "Buy",
-   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; x_plate.py",
-   "note": "new body in this build"
-  },
-  {
-   "stage": "zbar12-P-SL-Y1-X1",
-   "assembly": "Option parts",
-   "item": "X MBA pack",
-   "spec": "Steel 65 x 62 x 6",
-   "qty": 1,
-   "status": "Buy",
-   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; x_plate.py",
-   "note": "new body in this build"
-  },
-  {
-   "stage": "zbar12-P-SL-Y1-X1",
-   "assembly": "Option parts",
    "item": "X plate",
    "spec": "Steel 900 x 150 x 6",
    "qty": 1,
@@ -1578,9 +1581,9 @@
   {
    "stage": "zbar12-P-SL-Y1-X1",
    "assembly": "Option parts",
-   "item": "X rail pack",
-   "spec": "Steel 50 x 20 x 6",
-   "qty": 4,
+   "item": "X plate end piece",
+   "spec": "Steel 150 x 140 x 6",
+   "qty": 1,
    "status": "Buy",
    "source": "bootstrap-print/base-ties/packed-v5/build_options.py; x_plate.py",
    "note": "new body in this build"
@@ -1610,7 +1613,7 @@
    "assembly": "Fasteners (fastener_parts.py plan)",
    "item": "Fastener",
    "spec": "ISO 10642 M5 x 16",
-   "qty": 49,
+   "qty": 51,
    "status": "Buy",
    "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
    "note": "fastener plan of this build less zbar12's"
@@ -1706,22 +1709,25 @@
    "note": "fastener plan of this build less zbar12's"
   }
  ],
- "export_seconds": 515.5,
- "sweep_seconds": 117.7,
- "total_seconds": 520.1,
+ "export_seconds": 743.5,
+ "sweep_seconds": 218.3,
+ "total_seconds": 751.2,
  "step": false,
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "built_from": {
   "zbar12_recipe_sha256": "11d5234ac35e3d76fd5eef22161e5c182dd9092724d5ac31b146a9007579e6c3",
+  "core": "zbar12",
+  "core_code": "M-12-P-P-Z-SL-Y0-X0",
+  "core_recipe_sha256": "11d5234ac35e3d76fd5eef22161e5c182dd9092724d5ac31b146a9007579e6c3",
   "sources": {
-   "build_options.py": "b99af66bd726b5cf6574d4465c98735fea20f07344e6d46f067145a0b222ac61",
-   "build_packed.py": "3bc641582d36867e762eadb4a48366ccdc5a001ed52803bd40f0e994b55a31b2",
+   "build_options.py": "e5c48992f87d4142a7ea5ab45b8636ece496fa7e0fc00be967d96955cd450cf2",
+   "build_packed.py": "741e526e740b1c829c995e13e9ceb1a3825a3304fdb00165417fd253741c5633",
    "steel_bed.py": "d1cf2a3034d154bcb8ac9c5e83522082fbb5b9a20c8132688e0ffb421e96fdf8",
-   "block_bars.py": "4e2ec936e8f97f1e78b264242604f2c762645cfc17ef1e2acf0325a85015f711",
-   "y_plate.py": "aa6dd3f77ff39516339735dcc540d0c56e6575c6625890dbea796fff628dbecf",
-   "x_plate.py": "4daff9c764a2b732638548e28c083edc55a6c1161874a195bcee7fc003c72ab6",
+   "block_bars.py": "cf70b1bddab6cbb09d7de18c4c1e6f39276d0d37dcfe417721fbaef6fbf8a63a",
+   "y_plate.py": "4ec0aa92532fd20e1b5ab5f167c394e52e47bc0820af58b197ad138998e46931",
+   "x_plate.py": "35bef6eb8061a95229865264b38dcba9bb6ad4550d82fda366122d52bc054ea3",
    "z_bars.py": "b1ba52e856364425370c0bb8bf871e7e4d89b00003d3ea8e2ef01158b7e1cf96",
-   "fastener_parts.py": "70d16ffd205adb2b976eb38597671ddd24be56949d5d6894061123f0eb79a9f5",
+   "fastener_parts.py": "c895f808b38a2f4c70ba77568d6b694294cfc29cab0a6e9aaffce865350f9395",
    "stops_x.py": "db4d06bd672f086090c6999b5b1d1d2cd240557a3b9f858eba28a9daddcb86b3",
    "check_stops_x.py": "9ae0e27482e5e7ee5260f98f43002a93dee8fe2ae77a1a0f88b0a124a548cd71",
    "check_stops_y.py": "02b61a178f98a64065ab2bc0131f8f1d1b70144a9af5d56fc640a7801299d24e",
@@ -1731,5 +1737,5 @@
    "rhs-drill-map.csv": "a448937c1296e370ed322cf895594bc56815340bc75d0de213c05b8be48c2016"
   }
  },
- "method": "build_options.py: build_packed.stage_commands('zbar12') + the option layers; checks as named. Export: build_base.export's steps without the STEP (export_native)."
+ "method": "build_options.py: build_packed.compose('M-12-P-P-Z-SL-Y1-X1') = build_packed.core('M-12-P-P-Z-SL-Y0-X0') (zbar12) + the option layers (build_packed.options); checks as named. Export: build_base.export's steps without the STEP (export_native)."
 }

@@ -13,8 +13,10 @@ Options, in machine.py (BED, LAMINATE, YSHEET, BLOCK_BAR); none is in the recipe
              5 mm short of each end of the bed (on config 2 they stand on the Y bars).
   Y plate    one 450 x 900 x 6 steel sheet over the three Y tubes from their front end; the Y rails,
              screw supports, motor bracket and table stand on it, 6 mm higher.
-  X plate    one 150 x 900 x 6 steel plate on the bridge front wall under both X rails, centred on
-             them; the head moves 6 mm forward (not modelled) and the screw supports stay on the wall.
+  X plate    one 1040 x 150 x 6 steel plate over the bridge's whole front (X -632 to 408), the X rails,
+             BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it (since 10 Dec
+             2026; the X plate rows in options.json were rerun with it on 10 Dec, replacing the 9 Dec rows
+             run with the 900 plate at X -570 to 330, the screw supports on packs, the head not moved).
   and, on config 1 only, the earlier beds: the plate on crossbars, on four bars, and the sandwich.
 
 Poses: the centre, and the nine corners, sides and middle of the table with the tool 108 mm above
@@ -47,9 +49,9 @@ STEEL_BED = ("Steel bed: the slats, bearers and hardboard replaced by two 6 mm s
 Y_PLATE = ("Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to "
            "476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor "
            "overhangs its back end")
-X_PLATE = ("X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred "
-           "on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not "
-           "modelled; the X screw supports stay on the wall")
+X_PLATE = ("X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, "
+           "900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C "
+           "straight on it; the head and the X drive move 6 mm forward on it")
 SLATS = (-238.0, 242.0)          # the three aluminium slats, table Y at TableY 0
 OPTIONS = [      # key, number, short name, Build options, table ends, comment
     ("c1", "1", "Config 1", dict(), SLATS, f"{CONFIG1}. {SLAT_BED}."),
@@ -105,47 +107,67 @@ X3 = (-224.0, 0.0, 224.0)
 TABLE_LABELS = ("slat", "bearer", "Y bar", "bed bar", "bed top", "bed bottom", "bed web", "bed plate")
 
 
-def poses(ends):
-    front = SPY - (ends[0] + 50.0)          # work block flush with the front end of the table
-    rear = SPY - (ends[1] - 50.0)           # and with the rear end
+def poses(ends, spy=SPY):
+    """spy: the spindle axis Y of the build (Build.spy): 26 on the 12 mm plates, 2 on the 24 mm ones, 6 less
+    with the X plate (the head moves forward on it; until 10 Dec 2026 SPY was used on every row)."""
+    front = spy - (ends[0] + 50.0)          # work block flush with the front end of the table
+    rear = spy - (ends[1] - 50.0)           # and with the rear end
     return [(0.0, 0.0, 0.0)] + [(x, y, 50.0) for x in X3 for y in (rear, 0.0, front)], (front, rear)
+
+
+def measure(B, ends=None, breakdown=True, raw=False):
+    """Everything an option row holds, for one Build (Build(...) or Build.from_code(code)): stiffness at the
+    ten poses, the weakest middle and table-end poses, the table mass, six modes on the bench and the bounce
+    on the stand, and (breakdown) where the deflection comes from at each weakest table-end pose. ends: the
+    table's Y ends at TableY 0 (default the build's own, Build.table_ends). raw: also the unrounded values."""
+    ends = ends or B.table_ends
+    grid, (front, rear) = poses(ends, B.spy)
+    ks, kraw = {}, {}
+    for p in grid:
+        A = Assembly(B, p, zbar=ZBAR)
+        C = A.solve()
+        kraw[p] = [1/C[j, j]/1000 for j in range(3)]
+        ks[p] = [round(v, 3) for v in kraw[p]]
+        if p == (0.0, 0.0, 0.0):
+            A0 = A
+    table_kg = sum(        # the hardboard cap is lumped on the slats
+        mass for n, (mass, *_) in A0.m.lumped.items() if A0.m.label[n] in TABLE_LABELS)*1e3
+    ends_k = {p: k for p, k in ks.items() if p[1] != 0.0}
+    weakest = {a: min(ends_k, key=lambda p: ends_k[p][j]) for j, a in enumerate("XYZ")}
+    middle = {a: min((p for p in ks if p[1] == 0.0), key=lambda p: ks[p][j]) for j, a in enumerate("XYZ")}
+    r = dict(table_ends=list(ends), table_y=dict(front=front, rear=rear), spindle_y=B.spy,
+             poses={str(p): k for p, k in ks.items()},
+             centre=ks[(0.0, 0.0, 0.0)],
+             between=[min(k[j] for p, k in ks.items() if p[1] == 0.0) for j in range(3)],
+             end=[min(k[j] for k in ends_k.values()) for j in range(3)],
+             weakest={a: list(p) for a, p in weakest.items()}, weakest_middle={a: list(p) for a, p in middle.items()})
+    if breakdown:
+        r["breakdown_weakest"] = {}
+        for j, a in enumerate("XYZ"):
+            A = Assembly(B, weakest[a], zbar=ZBAR)
+            A.solve()
+            total = A.C[j, j]*1e5
+            r["breakdown_weakest"][a] = {g: round(v*total, 1) for g, v in list(A.breakdown(j).items())[:8]}
+    rigid = modes(Assembly(B, (0.0, 0.0, 0.0), stand=1e4, zbar=ZBAR), 6, raw=raw)
+    bounce = modes(A0, 1, raw=raw)          # the centre pose's model, on the stand
+    r.update(table_kg=round(table_kg, 1), modes=[dict(hz=m["hz"], main=m["main"], tool=m["tool_dir"]) for m in rigid],
+             stand_hz=bounce[0]["hz"])
+    if raw:
+        r["raw"] = dict(poses={str(p): k for p, k in kraw.items()}, table_kg=table_kg,
+                        modes=[m["hz_raw"] for m in rigid], stand_hz=bounce[0]["hz_raw"])
+    return r
 
 
 def run_one(opt):
     key, num, name, kw, ends, comment = opt
     t0 = time.time()
     B = Build(STAGE, grout=GROUT[FILL][0], **kw)
-    grid, (front, rear) = poses(ends)
-    ks = {}
-    for p in grid:
-        A = Assembly(B, p, zbar=ZBAR)
-        C = A.solve()
-        ks[p] = [round(1/C[j, j]/1000, 3) for j in range(3)]
-    A0 = Assembly(B, (0.0, 0.0, 0.0), zbar=ZBAR)
-    A0.solve()
-    table_kg = sum(        # the hardboard cap is lumped on the slats
-        mass for n, (mass, *_) in A0.m.lumped.items() if A0.m.label[n] in TABLE_LABELS)*1e3
-    ends_k = {p: k for p, k in ks.items() if p[1] != 0.0}
-    weakest = {a: min(ends_k, key=lambda p: ends_k[p][j]) for j, a in enumerate("XYZ")}
-    breakdown = {}
-    for j, a in enumerate("XYZ"):
-        A = Assembly(B, weakest[a], zbar=ZBAR)
-        A.solve()
-        total = A.C[j, j]*1e5
-        breakdown[a] = {g: round(v*total, 1) for g, v in list(A.breakdown(j).items())[:8]}
-    rigid = modes(Assembly(B, (0.0, 0.0, 0.0), stand=1e4, zbar=ZBAR), 6)
-    bounce = modes(Assembly(B, (0.0, 0.0, 0.0), zbar=ZBAR), 1)
-    r = dict(num=num, name=name, comment=comment, table_ends=ends, table_y=dict(front=front, rear=rear),
-             poses={str(p): k for p, k in ks.items()},
-             centre=ks[(0.0, 0.0, 0.0)],
-             between=[min(k[j] for p, k in ks.items() if p[1] == 0.0) for j in range(3)],
-             end=[min(k[j] for k in ends_k.values()) for j in range(3)],
-             weakest={a: list(p) for a, p in weakest.items()},
-             breakdown_weakest=breakdown, table_kg=round(table_kg, 1),
-             modes=[dict(hz=m["hz"], main=m["main"], tool=m["tool_dir"]) for m in rigid],
-             stand_hz=bounce[0]["hz"])
-    print(f"{num} {key:10s} centre {r['centre']} end {r['end']} mode {rigid[0]['hz']} Hz "
-          f"table {table_kg:.1f} kg ({time.time() - t0:.0f} s)", flush=True)
+    m = measure(B, ends)
+    r = dict(num=num, name=name, comment=comment, table_ends=ends, table_y=m["table_y"], poses=m["poses"],
+             centre=m["centre"], between=m["between"], end=m["end"], weakest=m["weakest"],
+             breakdown_weakest=m["breakdown_weakest"], table_kg=m["table_kg"], modes=m["modes"], stand_hz=m["stand_hz"])
+    print(f"{num} {key:10s} centre {r['centre']} end {r['end']} mode {r['modes'][0]['hz']} Hz "
+          f"table {r['table_kg']:.1f} kg ({time.time() - t0:.0f} s)", flush=True)
     return key, r
 
 

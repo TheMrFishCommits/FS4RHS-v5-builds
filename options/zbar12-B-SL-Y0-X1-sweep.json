@@ -1,7 +1,7 @@
 {
  "source": "zbar12-B-SL-Y0-X1.json",
- "sha256": "369f9c5b517588fe9836ad4add895a80180ac9de4ee3351d2b7405ec3fd088e7",
- "body_count": 600,
+ "sha256": "0c92908c619eb10930265b814399c084cd2cd123b3eedc7fbbb63a97354ceaf0",
+ "body_count": 597,
  "method": "Command solids including Boolean cuts and joins, cylinders polygonised to 96 equal sides. Positive-volume reporting threshold 0.015 mm3. Every unordered pair at each pose screened by its mesh bounding box, intersected if boxes have positive overlap. All pairs included. Discrete positions only.",
  "poses": [
   {
@@ -10,8 +10,8 @@
     -245,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
    "overlaps": [],
    "bounds_min_mm": [
     -667.0,
@@ -30,12 +30,372 @@
     -245,
     60
    ],
-   "pairs_considered": 179700,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 992,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 992,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -480,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -667.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -464,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 984,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -651.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -464,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -651.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -464,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 984,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -651.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -464,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -651.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -464,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -651.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -464,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
    "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
-    -667.0,
-    -483.0,
+    -651.0,
+    -427.0,
     0.0
    ],
    "bounds_max_mm": [
@@ -46,16 +406,16 @@
   },
   {
    "pose": [
-    -480,
-    -240,
+    -464,
+    0,
     0
    ],
-   "pairs_considered": 179700,
+   "pairs_considered": 177906,
    "positive_bbox_candidates": 983,
    "overlaps": [],
    "bounds_min_mm": [
-    -667.0,
-    -478.0,
+    -651.0,
+    -427.0,
     0.0
    ],
    "bounds_max_mm": [
@@ -66,374 +426,14 @@
   },
   {
    "pose": [
-    -480,
-    -240,
+    -464,
+    0,
     60
    ],
-   "pairs_considered": 179700,
+   "pairs_considered": 177906,
    "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
-    -667.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -480,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -667.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 980,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 980,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -651.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -464,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
     -651.0,
     -427.0,
     0.0
@@ -450,8 +450,8 @@
     125,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
    "overlaps": [],
    "bounds_min_mm": [
     -651.0,
@@ -470,8 +470,8 @@
     125,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -651.0,
@@ -490,8 +490,8 @@
     240,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
    "overlaps": [],
    "bounds_min_mm": [
     -651.0,
@@ -510,8 +510,8 @@
     240,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -651.0,
@@ -530,8 +530,8 @@
     245,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
    "overlaps": [],
    "bounds_min_mm": [
     -651.0,
@@ -550,8 +550,8 @@
     245,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -651.0,
@@ -570,8 +570,8 @@
     -245,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -590,8 +590,8 @@
     -245,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -610,8 +610,8 @@
     -240,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -630,8 +630,8 @@
     -240,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -650,8 +650,8 @@
     -125,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -670,3031 +670,3031 @@
     -125,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -387,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -300,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -269,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    0,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -224,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     28.2542,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    0,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     28.2542,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     28.2542,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     28.2542,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     28.2542,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -220,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    0,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    -150,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    0,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    0,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 979,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    -125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    0,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    0,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    0,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    125,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    240,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [
-    [
-     "Gauge tool",
-     "Stage3TableHardboardCap",
-     56.5083,
-     "gauge tool enters table at mechanical lower limit"
-    ]
-   ],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 978,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    150,
-    245,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 983,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    220,
-    -245,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    220,
-    -245,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -483.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    220,
-    -245,
-    60
-   ],
-   "pairs_considered": 179700,
+   "pairs_considered": 177906,
    "positive_bbox_candidates": 987,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -387,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -300,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -269,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    0,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -224,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     28.2542,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    0,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     28.2542,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     28.2542,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     28.2542,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     28.2542,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -220,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    0,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    -150,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    0,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    0,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 983,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    -125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    0,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    0,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    0,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    125,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    125,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    240,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [
+    [
+     "Gauge tool",
+     "Stage3TableHardboardCap",
+     56.5083,
+     "gauge tool enters table at mechanical lower limit"
+    ]
+   ],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 982,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    150,
+    245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 987,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    220,
+    -245,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    220,
+    -245,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -483.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    220,
+    -245,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
     -483.0,
     0.0
    ],
@@ -3710,8 +3710,8 @@
     -240,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3730,8 +3730,8 @@
     -240,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3750,8 +3750,8 @@
     -240,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3770,8 +3770,8 @@
     -125,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [
     [
      "Gauge tool",
@@ -3797,8 +3797,8 @@
     -125,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3817,8 +3817,8 @@
     -125,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3837,8 +3837,8 @@
     0,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [
     [
      "Gauge tool",
@@ -3864,8 +3864,8 @@
     0,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3884,8 +3884,8 @@
     0,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3904,8 +3904,8 @@
     125,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [
     [
      "Gauge tool",
@@ -3931,8 +3931,8 @@
     125,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3951,8 +3951,8 @@
     125,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -3971,8 +3971,8 @@
     240,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [
     [
      "Gauge tool",
@@ -3998,8 +3998,8 @@
     240,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4018,8 +4018,8 @@
     240,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4038,8 +4038,8 @@
     245,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [
     [
      "Gauge tool",
@@ -4065,8 +4065,8 @@
     245,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4085,8 +4085,8 @@
     245,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4105,8 +4105,8 @@
     -245,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 985,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4125,8 +4125,8 @@
     -245,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4145,8 +4145,8 @@
     -245,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4165,91 +4165,91 @@
     -240,
     -60
    ],
-   "pairs_considered": 179700,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 989,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    224,
+    -240,
+    0
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 986,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    224,
+    -240,
+    60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 991,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -478.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    224,
+    -125,
+    -60
+   ],
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
+   "overlaps": [],
+   "bounds_min_mm": [
+    -635.0,
+    -427.0,
+    0.0
+   ],
+   "bounds_max_mm": [
+    559.0,
+    554.5,
+    909.5
+   ]
+  },
+  {
+   "pose": [
+    224,
+    -125,
+    0
+   ],
+   "pairs_considered": 177906,
    "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    224,
-    -240,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 982,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    224,
-    -240,
-    60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 987,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -478.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    224,
-    -125,
-    -60
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
-    -427.0,
-    0.0
-   ],
-   "bounds_max_mm": [
-    559.0,
-    554.5,
-    909.5
-   ]
-  },
-  {
-   "pose": [
-    224,
-    -125,
-    0
-   ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
-   "overlaps": [],
-   "bounds_min_mm": [
-    -635.0,
     -427.0,
     0.0
    ],
@@ -4265,8 +4265,8 @@
     -125,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4285,8 +4285,8 @@
     0,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4305,8 +4305,8 @@
     0,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4325,8 +4325,8 @@
     0,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4345,8 +4345,8 @@
     125,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4365,8 +4365,8 @@
     125,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4385,8 +4385,8 @@
     125,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4405,8 +4405,8 @@
     240,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4425,8 +4425,8 @@
     240,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4445,8 +4445,8 @@
     240,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4465,8 +4465,8 @@
     245,
     -60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 984,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 988,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4485,8 +4485,8 @@
     245,
     0
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 981,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 985,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4505,8 +4505,8 @@
     245,
     60
    ],
-   "pairs_considered": 179700,
-   "positive_bbox_candidates": 986,
+   "pairs_considered": 177906,
+   "positive_bbox_candidates": 990,
    "overlaps": [],
    "bounds_min_mm": [
     -635.0,
@@ -4520,7 +4520,7 @@
    ]
   }
  ],
- "unique_mesh_intersections": 1355,
+ "unique_mesh_intersections": 1359,
  "pose_domain": "Entire stated sample grid over the table. Left service travel uses LiftZ >= 0; deliberate setter probing has a separate test. LiftZ -60 replaced by this build's soft Z limit -60.",
  "soft_z_limit": -60,
  "table_depths": null

@@ -1,0 +1,2112 @@
+{
+ "matched_features": 4213,
+ "neutral": {
+  "boolean_ms": 88263.776,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 585,
+  "count": 0,
+  "interferences": [],
+  "ms": 10141.482,
+  "pairs_candidate": 1374,
+  "pairs_cleared": 372,
+  "pairs_excluded": 0,
+  "pairs_intersected": 1002,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+   {
+    "a": "Chain lower run",
+    "b": "Chain return",
+    "boolean_ms": 6761.881,
+    "ms": 6761.887,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Chain return",
+    "b": "Chain upper run",
+    "boolean_ms": 4552.691,
+    "ms": 4552.697,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam L",
+    "b": "Screw spine",
+    "boolean_ms": 3320.762,
+    "ms": 3320.768,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam R",
+    "b": "Screw spine",
+    "boolean_ms": 3120.654,
+    "ms": 3120.659,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam R",
+    "b": "Y plate",
+    "boolean_ms": 2600.056,
+    "ms": 2600.058,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Screw spine",
+    "b": "Y plate",
+    "boolean_ms": 1573.219,
+    "ms": 1573.223,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Column R",
+    "b": "Bridge",
+    "boolean_ms": 1377.309,
+    "ms": 1377.312,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Column L",
+    "b": "Bridge",
+    "boolean_ms": 1024.386,
+    "ms": 1024.391,
+    "tessellate_ms": 0.0
+   }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 24,
+  "truncated": false,
+  "unchecked": []
+ },
+ "sha256": {
+  "M-24-S-P-Z-SC-Y1-X1.sc": "c8392f3a9afe0460bdcc69906b5cd2d572f9509c96c434c94e873af426e81e4f",
+  "M-24-S-P-Z-SC-Y1-X1.json": "2167114540ad25f2360599a6f3df106a62ec5fa23e8af5874dac673277a0a378",
+  "M-24-S-P-Z-SC-Y1-X1-sweep.json": "a37dd805bb307dbd05ace5d69ce0e82cbbc420989c4f71185e9822141075ed36"
+ },
+ "stage": "M-24-S-P-Z-SC-Y1-X1",
+ "configuration": "M-24-S-P-Z-G1-SC-Y1-X1",
+ "option_row": "P3",
+ "option_key": "phase-b-p3",
+ "option_name": "24 mm plates, steel X lands, Y pads, SC, both plates",
+ "body_count": 585,
+ "soft_z_limit": {
+  "liftz": -60,
+  "mechanical": -60,
+  "continuous_check": {
+   "limit": -60,
+   "tool_bottom_at_liftz0": 342.0,
+   "tool_xy_region_table_local": [
+    -227.0,
+    -252.0,
+    227.0,
+    244.0
+   ],
+   "depths": {
+    "Sacrificial board": 4
+   },
+   "inherited_from_zbar12": {
+    "Y M6 anchor pack": 2.0,
+    "Stage3TableHardboardCap": 2.0,
+    "Table cap retaining screw": 0.5
+   },
+   "binding": [
+    {
+     "body": "Sacrificial board screw 205 212",
+     "lowest_tool_z": 281.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 0.0
+    },
+    {
+     "body": "Sacrificial board screw 205 -208",
+     "lowest_tool_z": 281.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 0.0
+    },
+    {
+     "body": "Sacrificial board screw -205 212",
+     "lowest_tool_z": 281.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 0.0
+    },
+    {
+     "body": "Sacrificial board screw -205 -208",
+     "lowest_tool_z": 281.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 0.0
+    }
+   ]
+  },
+  "sweep_alone_lowest": -60,
+  "probes": {},
+  "sweep_contacts": [
+   {
+    "pair": [
+     "Gauge tool",
+     "Sacrificial board"
+    ],
+    "label": "gauge tool enters table at mechanical lower limit",
+    "poses": 15
+   }
+  ],
+  "tool_lowest_z": 282.0,
+  "rule": "lowest whole-mm LiftZ >= -60 with the sweep clean (travel_z set to twice the limit, so the sweep's 'gauge tool enters table' rule applies there) and no table body entered deeper than its cuttable depth anywhere over the table"
+ },
+ "steel_on_table": {
+  "kg": 22.96,
+  "bodies": 49,
+  "parts_over_50g": {
+   "Steel bed lower sheet": 9.285,
+   "Steel bed upper sheet": 7.697,
+   "Steel bearer -100": 2.545,
+   "Steel bearer 100 R": 1.083,
+   "Steel bearer 100 L": 1.083,
+   "Y block spacer -150 1": 0.264,
+   "Y block spacer 150 1": 0.264,
+   "Y block spacer -150 -1": 0.264,
+   "Y block spacer 150 -1": 0.264
+  },
+  "screws_and_small_parts_kg": 0.204
+ },
+ "checks": {
+  "layers": {
+   "ok": true,
+   "applied": [
+    "steel_bed",
+    "y_plate",
+    "x_plate"
+   ],
+   "note": "each layer's own count self-check passed (they raise otherwise)"
+  },
+  "drilling": {
+   "ok": true,
+   "wall_stations": 305,
+   "map_rows": 254,
+   "plate_rows": 51,
+   "plate_rows_by_purpose": {
+    "Y plate fixing M5": 41,
+    "X plate fixing M5": 10
+   },
+   "file": "M-24-S-P-Z-SC-Y1-X1-drill-rows.csv"
+  },
+  "y_clearance": {
+   "ok": true,
+   "moving_bodies": 51,
+   "fixed_bodies": 186,
+   "pairs": 9486,
+   "minimum_mm": 2.0,
+   "intersections": [],
+   "bed_underside": "Steel bed lower sheet",
+   "bed_underside_z": 268.0,
+   "drive_parts": {
+    "Y SYK MBA12-C": {
+     "mm": 2.0,
+     "moving": "Steel bed lower sheet",
+     "top_z": 266.0
+    },
+    "Y motor envelope": {
+     "mm": 3.35,
+     "moving": "Steel bed lower sheet",
+     "top_z": 264.65
+    },
+    "Y SYK FK12 flange": {
+     "mm": 5.0,
+     "moving": "Steel bed lower sheet",
+     "top_z": 263.0
+    },
+    "Y BF": {
+     "mm": 5.0,
+     "moving": "Steel bearer -100",
+     "top_z": 254.0
+    }
+   },
+   "nearest": [
+    {
+     "moving": "Steel bed lower sheet",
+     "fixed": "Y SYK MBA12-C",
+     "mm": 2.0
+    },
+    {
+     "moving": "Steel bearer -100",
+     "fixed": "Y stop front M18 locknut 85",
+     "mm": 2.0
+    },
+    {
+     "moving": "Steel bearer -100",
+     "fixed": "Y stop front M18 locknut 98",
+     "mm": 2.0
+    },
+    {
+     "moving": "Steel bearer 100 R",
+     "fixed": "Y stop rear M18 locknut 85",
+     "mm": 2.0
+    },
+    {
+     "moving": "Steel bearer 100 R",
+     "fixed": "Y stop rear M18 locknut 98",
+     "mm": 2.0
+    },
+    {
+     "moving": "Steel bed lower sheet",
+     "fixed": "Y motor envelope",
+     "mm": 3.35
+    },
+    {
+     "moving": "Y block spacer 150 -1",
+     "fixed": "Y stop front LJ18 body envelope",
+     "mm": 4.0
+    },
+    {
+     "moving": "Y block spacer 150 1",
+     "fixed": "Y stop rear LJ18 body envelope",
+     "mm": 4.0
+    }
+   ],
+   "bed_underside_to": {
+    "Y SYK MBA12-C": 2.0,
+    "Y motor envelope": 3.35,
+    "Y SYK FK12 flange": 5.0,
+    "Y BF": 14.0
+   },
+   "spec_2_3.35_5_14": {
+    "Y SYK MBA12-C": {
+     "spec": 2.0,
+     "model": 2.0,
+     "ok": true
+    },
+    "Y motor envelope": {
+     "spec": 3.35,
+     "model": 3.35,
+     "ok": true
+    },
+    "Y SYK FK12 flange": {
+     "spec": 5.0,
+     "model": 5.0,
+     "ok": true
+    },
+    "Y BF": {
+     "spec": 14.0,
+     "model": 14.0,
+     "ok": true
+    }
+   }
+  },
+  "y_sensor_targets": {
+   "ok": true,
+   "sensing_zone_mm": 8.0,
+   "front": {
+    "face_x": 124.0,
+    "axis_y_z": [
+     -372.0,
+     236.0
+    ],
+    "blocks_seen_at_tabley": {
+     "Y block 150 -1": [
+      -261.25,
+      -239.75
+     ]
+    },
+    "other_metal_in_zone": {
+     "Y block spacer 150 -1": [
+      -261.25,
+      -240.0
+     ],
+     "Bed block screw 134 -116": [
+      -261.25,
+      -245.501
+     ]
+    },
+    "false_targets": [],
+    "nearest_other_metal_within_12mm": [
+     {
+      "body": "Steel bearer -100",
+      "mm": 7.0,
+      "material": "Steel"
+     }
+    ]
+   },
+   "rear": {
+    "face_x": 124.0,
+    "axis_y_z": [
+     376.0,
+     236.0
+    ],
+    "blocks_seen_at_tabley": {
+     "Y block 150 1": [
+      239.75,
+      261.25
+     ]
+    },
+    "other_metal_in_zone": {
+     "Y block spacer 150 1": [
+      240.0,
+      261.25
+     ],
+     "Bed block screw 134 120": [
+      245.501,
+      261.25
+     ]
+    },
+    "false_targets": [],
+    "nearest_other_metal_within_12mm": [
+     {
+      "body": "Steel bearer 100 R",
+      "mm": 7.0,
+      "material": "Steel"
+     }
+    ]
+   }
+  },
+  "x_sensor": {
+   "ok": true,
+   "left_sensor_base_y_z": [
+    173.0,
+    601.0
+   ],
+   "expected": [
+    173.0,
+    601.0
+   ]
+  },
+  "setter": {
+   "ok": true,
+   "gauge_tool_offset_y_mm": 0.0,
+   "tool_edge_to_button_edge_mm": 7.21,
+   "setter_y": [
+    2.0,
+    -4.0
+   ],
+   "bolts_through_seat_holes": true,
+   "heel_shim_margin_on_seat_mm": {
+    "Setter heel shim -1": 2.606,
+    "Setter heel shim 1": 2.606
+   },
+   "bolt_to_web_mm": {
+    "Setter clamp bolt -1": 23.708,
+    "Setter clamp bolt 1": 11.708,
+    "Setter heel bolt -1": 36.394,
+    "Setter heel bolt 1": 24.394
+   },
+   "nearest": [
+    {
+     "setter": "Setter heel bolt -1",
+     "other": "Y plate",
+     "mm": 24.476
+    },
+    {
+     "setter": "Setter heel bolt 1",
+     "other": "Y plate",
+     "mm": 24.476
+    },
+    {
+     "setter": "Setter heel bolt -1",
+     "other": "Y beam L",
+     "mm": 27.892
+    },
+    {
+     "setter": "Setter heel bolt 1",
+     "other": "Y beam L",
+     "mm": 27.892
+    },
+    {
+     "setter": "Setter housing",
+     "other": "Sacrificial board",
+     "mm": 28.445
+    }
+   ]
+  },
+  "board_screws": {
+   "ok": true,
+   "board_z": [
+    279.0,
+    285.0
+   ],
+   "plate_z": [
+    268.0,
+    279.0
+   ],
+   "tool_lowest_reach_z": 282.0,
+   "screws": [
+    {
+     "screw": "Sacrificial board screw -205 -208",
+     "head_z": 281.0,
+     "below_board_top": 4.0,
+     "below_tool_lowest_reach": 1.0,
+     "tip_z": 269.0,
+     "tip_above_plate_underside": 1.0,
+     "into_plate": 10.0,
+     "ok": true
+    },
+    {
+     "screw": "Sacrificial board screw -205 212",
+     "head_z": 281.0,
+     "below_board_top": 4.0,
+     "below_tool_lowest_reach": 1.0,
+     "tip_z": 269.0,
+     "tip_above_plate_underside": 1.0,
+     "into_plate": 10.0,
+     "ok": true
+    },
+    {
+     "screw": "Sacrificial board screw 205 -208",
+     "head_z": 281.0,
+     "below_board_top": 4.0,
+     "below_tool_lowest_reach": 1.0,
+     "tip_z": 269.0,
+     "tip_above_plate_underside": 1.0,
+     "into_plate": 10.0,
+     "ok": true
+    },
+    {
+     "screw": "Sacrificial board screw 205 212",
+     "head_z": 281.0,
+     "below_board_top": 4.0,
+     "below_tool_lowest_reach": 1.0,
+     "tip_z": 269.0,
+     "tip_above_plate_underside": 1.0,
+     "into_plate": 10.0,
+     "ok": true
+    }
+   ]
+  },
+  "sweep": {
+   "ok": true,
+   "poses": 217,
+   "bodies": 585,
+   "seconds": 23.1,
+   "contacts": [
+    {
+     "pair": [
+      "Gauge tool",
+      "Sacrificial board"
+     ],
+     "label": "gauge tool enters table at mechanical lower limit",
+     "poses": 15
+    }
+   ]
+  },
+  "x_stops": {
+   "ok": true,
+   "poses": 93,
+   "unexpected": [],
+   "access_hits": [],
+   "target_position": [
+    {
+     "end": "L",
+     "tip": [
+      -565.25,
+      173.0,
+      601
+     ],
+     "working_X": -480,
+     "nominal_target_trip": -482,
+     "core_leading_edge_at_trip": -565.25,
+     "rail_pole_edge_gap": 15.0,
+     "land_pole_edge_gap": 4.0,
+     "carriage_proxy_gap_at_trip": 3.0
+    },
+    {
+     "end": "R",
+     "tip": [
+      309.25,
+      166.0,
+      601
+     ],
+     "working_X": 224,
+     "nominal_target_trip": 226,
+     "core_leading_edge_at_trip": 309.25,
+     "rail_pole_edge_gap": 15.0,
+     "land_pole_edge_gap": 5.0,
+     "carriage_proxy_gap_at_trip": 3.0
+    }
+   ],
+   "error": null,
+   "checked_as": "steel"
+  },
+  "y_stops": {
+   "ok": true,
+   "checked_pairs": 6942,
+   "slide_configurations": 72,
+   "intersections": [],
+   "lane_hits": [],
+   "carriage_detection": [
+    {
+     "end": "front",
+     "carriage_centre": -98.0,
+     "nominal_nose": [
+      124,
+      -372,
+      236.0
+     ],
+     "metal_edge_crosses_sensor_centre_at": -248.75,
+     "minimum_other_carriage_clearance_to_sensor_disc_y": 178.5
+    },
+    {
+     "end": "rear",
+     "carriage_centre": 102.0,
+     "nominal_nose": [
+      124,
+      376,
+      236.0
+     ],
+     "metal_edge_crosses_sensor_centre_at": 248.75,
+     "minimum_other_carriage_clearance_to_sensor_disc_y": 178.5
+    }
+   ]
+  },
+  "fasteners": {
+   "ok": true,
+   "rail_screws": {
+    "X": 32,
+    "Y": 28,
+    "Z": 12
+   },
+   "rail_screw_lengths": [
+    {
+     "layer": "y_plate",
+     "screw": "Y rail screw",
+     "old": "M5 x 20",
+     "new": "M5 x 25",
+     "qty": 28
+    },
+    {
+     "layer": "x_plate",
+     "screw": "X rail screw",
+     "old": "M5 x 35",
+     "new": "M5 x 40",
+     "qty": 32
+    }
+   ],
+   "layer_screws_held_back": 83,
+   "inserted": 605,
+   "unclassified": [],
+   "core_rail_screws": {
+    "X": 32,
+    "Y": 28,
+    "Z": 12
+   }
+  },
+  "neutral": {
+   "ok": true,
+   "interferences": 0,
+   "bodies_checked": 585,
+   "budget_s": 240.0,
+   "ms": 10141.482,
+   "matched_features": 4213
+  },
+  "regression": {
+   "ok": true,
+   "stages": {
+    "starter": true,
+    "metal": true,
+    "spaced": true,
+    "metal12": true,
+    "spaced12": true,
+    "steel": true,
+    "steelz": true,
+    "steel12": true,
+    "steelz12": true,
+    "zbar": true,
+    "zbar12": true
+   }
+  }
+ },
+ "ok": true,
+ "layers": {
+  "steel_bed": {
+   "bed": "SC",
+   "removed": 135,
+   "added": 42,
+   "bed_top": 279.0,
+   "board_mm": 6.0,
+   "sheet": 2,
+   "bearer": 3,
+   "bearer relief": 1,
+   "block screw": 16,
+   "nut screw": 4,
+   "plate screw": 12,
+   "board": 1,
+   "board screw": 4
+  },
+  "y_plate": {
+   "plate": {
+    "name": "Y plate",
+    "x": [
+     -225.0,
+     225.0
+    ],
+    "y": [
+     -424.0,
+     476.0
+    ],
+    "z": [
+     200.0,
+     206.0
+    ]
+   },
+   "lifted": {
+    "table": 72,
+    "fixed": 62,
+    "fixed_bodies": [
+     "Y BF",
+     "Y BF 6000ZZ bearing",
+     "Y BF foot -23 0 head pack",
+     "Y BF foot -23 0 screw",
+     "Y BF foot 23 0 head pack",
+     "Y BF foot 23 0 screw",
+     "Y BF journal",
+     "Y FK cartridge M4 -1 -1",
+     "Y FK cartridge M4 -1 1",
+     "Y FK cartridge M4 1 -1",
+     "Y FK cartridge M4 1 1",
+     "Y FK12 collar 1",
+     "Y FK12 collar 2",
+     "Y FK12 locknut",
+     "Y FK12 precision journal",
+     "Y M12x1 shaft thread envelope",
+     "Y MBA foot -25 30 screw",
+     "Y MBA foot -25 50 screw",
+     "Y MBA foot 25 30 screw",
+     "Y MBA foot 25 50 screw",
+     "Y SGL34C flex section",
+     "Y SGL34C motor hub",
+     "Y SGL34C screw hub",
+     "Y SYK FK12 bearing barrel",
+     "Y SYK FK12 flange",
+     "Y SYK MBA12-C",
+     "Y floating bush -339.5 -23.0",
+     "Y floating bush -339.5 23.0",
+     "Y floating seat",
+     "Y motor bush 389.5 -25",
+     "Y motor bush 389.5 25",
+     "Y motor bush 409.5 -25",
+     "Y motor bush 409.5 25",
+     "Y motor envelope",
+     "Y motor face shim",
+     "Y motor register",
+     "Y motor seat",
+     "Y motor shaft",
+     "Y rail -1",
+     "Y rail 1",
+     "Y seat M6x16 -48 -360.5 head",
+     "Y seat M6x16 -48 -360.5 shank",
+     "Y seat M6x16 -48 -392.5 head",
+     "Y seat M6x16 -48 -392.5 shank",
+     "Y seat M6x16 48 -360.5 head",
+     "Y seat M6x16 48 -360.5 shank",
+     "Y seat M6x16 48 -392.5 head",
+     "Y seat M6x16 48 -392.5 shank",
+     "Y shaft coupling journal",
+     "Y stop front LJ18 body envelope",
+     "Y stop front M18 locknut 85",
+     "Y stop front M18 locknut 98",
+     "Y stop front holder M6",
+     "Y stop front holder M6 top washer",
+     "Y stop front sensor holder",
+     "Y stop rear LJ18 body envelope",
+     "Y stop rear M18 locknut 85",
+     "Y stop rear M18 locknut 98",
+     "Y stop rear holder M6",
+     "Y stop rear holder M6 top washer",
+     "Y stop rear sensor holder",
+     "Y thread envelope"
+    ]
+   },
+   "screw_changes": [
+    {
+     "screw": "Y BF foot",
+     "thread": "M5",
+     "old": "M5 x 45",
+     "new": "M5 x 50",
+     "qty": 2,
+     "tip_past_inside_face_mm": 2.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y MBA foot",
+     "thread": "M6",
+     "old": "M6 x 35",
+     "new": "M6 x 40",
+     "qty": 4,
+     "tip_past_inside_face_mm": 4.5,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y seat M6x20",
+     "thread": "M6",
+     "old": "M6 x 16",
+     "new": "M6 x 20",
+     "qty": 4,
+     "tip_past_inside_face_mm": 4.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y stop front holder M6",
+     "thread": "M6",
+     "old": "M6 x 16",
+     "new": "M6 x 20",
+     "qty": 1,
+     "tip_past_inside_face_mm": 1.4,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y stop rear holder M6",
+     "thread": "M6",
+     "old": "M6 x 16",
+     "new": "M6 x 20",
+     "qty": 1,
+     "tip_past_inside_face_mm": 1.4,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y rail screw",
+     "thread": "M5",
+     "old": "M5 x 20",
+     "new": "M5 x 25",
+     "qty": 28,
+     "tip_past_inside_face_mm": 5.0,
+     "in_recipe": false,
+     "note": "drawn by fastener_parts.py from the rail counterbores; the driver sets the new length"
+    }
+   ],
+   "renamed": {
+    "Y seat M6x16 -48 -392.5 head": "Y seat M6x20 -48 -392.5 head",
+    "Y seat M6x16 -48 -392.5 shank": "Y seat M6x20 -48 -392.5 shank",
+    "Y seat M6x16 -48 -360.5 head": "Y seat M6x20 -48 -360.5 head",
+    "Y seat M6x16 -48 -360.5 shank": "Y seat M6x20 -48 -360.5 shank",
+    "Y seat M6x16 48 -392.5 head": "Y seat M6x20 48 -392.5 head",
+    "Y seat M6x16 48 -392.5 shank": "Y seat M6x20 48 -392.5 shank",
+    "Y seat M6x16 48 -360.5 head": "Y seat M6x20 48 -360.5 head",
+    "Y seat M6x16 48 -360.5 shank": "Y seat M6x20 48 -360.5 shank"
+   },
+   "added": [
+    {
+     "item": "Steel plate 450 x 900 x 6",
+     "qty": 1,
+     "body": "Y plate"
+    },
+    {
+     "item": "Countersunk screw ISO 10642 M5 x 16",
+     "qty": 41,
+     "note": "flush in the plate, into new M5 taps in the tube tops, tips 5 mm past the inside face"
+    }
+   ],
+   "plate_holes": {
+    "clearance": 40,
+    "grout_ports": 3,
+    "countersunk": 41
+   },
+   "drill_rows": [
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ]
+   ],
+   "board": {
+    "thickness": 6.0,
+    "top": 285.0,
+    "underside": 279.0
+   }
+  },
+  "x_plate": {
+   "plate": {
+    "name": "X plate",
+    "x": [
+     -632.0,
+     408.0
+    ],
+    "y": [
+     196.0,
+     202.0
+    ],
+    "z": [
+     448.0,
+     598.0
+    ],
+    "joint_x": 268.0,
+    "pieces": [
+     {
+      "body": "X plate",
+      "x": [
+       -632.0,
+       268.0
+      ],
+      "length": 900.0,
+      "holes": 32,
+      "fixings": [
+       -540.0,
+       -420.0,
+       -300.0,
+       -180.0,
+       -60.0,
+       60.0,
+       180.0,
+       246.0
+      ]
+     },
+     {
+      "body": "X plate end piece",
+      "x": [
+       268.0,
+       408.0
+      ],
+      "length": 140.0,
+      "holes": 8,
+      "fixings": [
+       290.0,
+       326.0
+      ]
+     }
+    ],
+    "joint": "butt joint at X 268, between the rail screws at X 240 and 300, 25.25 mm of steel from the nearest clearance hole; the rails cross it: both pieces are screwed down, then the two rail bands are faced (or lapped) across the joint in one pass, step under 0.02 mm",
+    "change": "44: the whole bridge front, two pieces, no packs (owner, 10 Dec 2026)"
+   },
+   "moved": {
+    "head": 178,
+    "fixed": 54,
+    "fixed_bodies": [
+     "X BF",
+     "X BF 6000ZZ bearing",
+     "X BF foot -23 0 head pack",
+     "X BF foot -23 0 screw",
+     "X BF foot 23 0 head pack",
+     "X BF foot 23 0 screw",
+     "X BF journal",
+     "X FK cartridge M4 -1 -1",
+     "X FK cartridge M4 -1 1",
+     "X FK cartridge M4 1 -1",
+     "X FK cartridge M4 1 1",
+     "X FK12 collar 1",
+     "X FK12 collar 2",
+     "X FK12 locknut",
+     "X FK12 precision journal",
+     "X M12x1 shaft thread envelope",
+     "X MBA foot -25 30 screw",
+     "X MBA foot -25 50 screw",
+     "X MBA foot 25 30 screw",
+     "X MBA foot 25 50 screw",
+     "X SGL34C flex section",
+     "X SGL34C motor hub",
+     "X SGL34C screw hub",
+     "X SYK FK12 bearing barrel",
+     "X SYK FK12 flange",
+     "X SYK MBA12-C",
+     "X land -1",
+     "X land 1",
+     "X motor envelope",
+     "X motor face shim",
+     "X motor register",
+     "X motor shaft",
+     "X rail -1",
+     "X rail 1",
+     "X shaft coupling journal",
+     "X stop L M18 sensor",
+     "X stop L cable boot",
+     "X stop L hard counterbore sleeve",
+     "X stop L lower sensor locknut",
+     "X stop L sensor bracket",
+     "X stop L terminal head washer",
+     "X stop L terminal rail screw",
+     "X stop L upper sensor locknut",
+     "X stop R M18 sensor",
+     "X stop R cable boot",
+     "X stop R hard counterbore sleeve",
+     "X stop R lower sensor locknut",
+     "X stop R sensor bracket",
+     "X stop R terminal head washer",
+     "X stop R terminal rail screw",
+     "X stop R upper sensor locknut",
+     "X tail pad -1",
+     "X tail pad 1",
+     "X thread envelope"
+    ],
+    "stays_in_tray": [
+     "Chain moving cleat",
+     "Chain return",
+     "Chain upper run",
+     "Cross moving 360",
+     "Cross moving 390",
+     "Flange moving 355",
+     "Flange moving 398"
+    ]
+   },
+   "chain_arm": {
+    "body": "Ply chain arm",
+    "length": [
+     251.0,
+     257.0
+    ]
+   },
+   "packs": {},
+   "screw_changes": [
+    {
+     "screw": "X BF foot",
+     "thread": "M5",
+     "old": "M5 x 40",
+     "new": "M5 x 45",
+     "qty": 2,
+     "tip_past_inside_face_mm": 2.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "X MBA foot",
+     "thread": "M6",
+     "old": "M6 x 30",
+     "new": "M6 x 35",
+     "qty": 4,
+     "tip_past_inside_face_mm": 4.5,
+     "in_recipe": true
+    },
+    {
+     "screw": "X stop L terminal rail",
+     "thread": "M5",
+     "old": "M5 x 55",
+     "new": "M5 x 60",
+     "qty": 1,
+     "tip_past_inside_face_mm": 5.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "X stop R terminal rail",
+     "thread": "M5",
+     "old": "M5 x 55",
+     "new": "M5 x 60",
+     "qty": 1,
+     "tip_past_inside_face_mm": 5.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "X rail screw",
+     "thread": "M5",
+     "old": "M5 x 35",
+     "new": "M5 x 40",
+     "qty": 32,
+     "tip_past_inside_face_mm": 4.0,
+     "in_recipe": false,
+     "note": "drawn by fastener_parts.py from the rail counterbores, less the two terminal stations; the driver sets the new length"
+    }
+   ],
+   "added": [
+    {
+     "item": "Steel plate 900 x 150 x 6",
+     "qty": 1,
+     "body": "X plate"
+    },
+    {
+     "item": "Steel plate 140 x 150 x 6",
+     "qty": 1,
+     "body": "X plate end piece"
+    },
+    {
+     "item": "Countersunk screw ISO 10642 M5 x 16",
+     "qty": 10,
+     "note": "flush in the plate on Z 523, into new M5 taps in the bridge front wall, tips 5 mm past the inside face"
+    }
+   ],
+   "rail_holes": {
+    "plate": 34,
+    "packs": 0
+   },
+   "drill_rows": [
+    [
+     "Bridge",
+     "front",
+     -540.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     -420.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     -300.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     -180.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     -60.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     60.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     180.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     246.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     290.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ],
+    [
+     "Bridge",
+     "front",
+     326.0,
+     202.0,
+     523.0,
+     "Y",
+     1,
+     4.2,
+     "X plate fixing M5"
+    ]
+   ],
+   "x_sensors": {
+    "L": {
+     "base_y_z": [
+      173.0,
+      601.0
+     ],
+     "was": [
+      179.0,
+      601.0
+     ]
+    },
+    "R": {
+     "base_y_z": [
+      166.0,
+      601.0
+     ],
+     "was": [
+      172.0,
+      601.0
+     ]
+    },
+    "stops_x_197": "stops_x.current_commands asserts the left sensor base [179, 601]; with the X plate it is [173, 601]"
+   },
+   "setter": {
+    "button_diameter": 20.42,
+    "gauge_tool_diameter": 6.0,
+    "offset_y_mm": 0.0,
+    "tool_edge_to_button_edge_mm": 7.21,
+    "setter_x": -269.0,
+    "setter_y": [
+     2.0,
+     -4.0
+    ],
+    "moved_y_mm": -6.0,
+    "moved_bodies": [
+     "Setter button",
+     "Setter clamp bolt -1",
+     "Setter clamp bolt 1",
+     "Setter fixed cable outlet",
+     "Setter foot",
+     "Setter heel bolt -1",
+     "Setter heel bolt 1",
+     "Setter heel shim -1",
+     "Setter heel shim 1",
+     "Setter housing",
+     "Setter retaining washer -1",
+     "Setter retaining washer 1"
+    ],
+    "bracket_features_moved": [
+     "seat 70 round",
+     "seat to the clamps 27 x 114",
+     "4 clamp holes 6.6"
+    ],
+    "bracket_stays": [
+     "back plate",
+     "web",
+     "curved underside",
+     "4 side holes",
+     "4 bracket fixings",
+     "Y beam L holes (drill map unchanged)"
+    ],
+    "note": "change 43: the setter and the bracket's seat move 6 mm forward with the head, so the gauge tool lands on the button centre; the bracket's back plate, web and fixings and the beam holes stay"
+   }
+  }
+ },
+ "fasteners": {
+  "inserted": 605,
+  "rail_screw_corrections": [
+   {
+    "layer": "y_plate",
+    "screw": "Y rail screw",
+    "old": "M5 x 20",
+    "new": "M5 x 25",
+    "qty": 28
+   },
+   {
+    "layer": "x_plate",
+    "screw": "X rail screw",
+    "old": "M5 x 35",
+    "new": "M5 x 40",
+    "qty": 32
+   }
+  ],
+  "unclassified": []
+ },
+ "purchase_delta": [
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Sacrificial board",
+   "spec": "MDF 450 x 440 x 6",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; steel_bed.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Steel bearer",
+   "spec": "Steel 175 x 50 x 16",
+   "qty": 2,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; steel_bed.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Steel bearer",
+   "spec": "Steel 440 x 50 x 16",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; steel_bed.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Steel bed lower sheet",
+   "spec": "Steel 450 x 440 x 6",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; steel_bed.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Steel bed upper sheet",
+   "spec": "Steel 450 x 440 x 5",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; steel_bed.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "X plate",
+   "spec": "Steel 900 x 150 x 6",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; x_plate.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "X plate end piece",
+   "spec": "Steel 150 x 140 x 6",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; x_plate.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y plate",
+   "spec": "Steel 900 x 450 x 6",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; y_plate.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Centre fixture slat",
+   "spec": "Aluminium 480 x 148 x 18",
+   "qty": -1,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Left fixture slat",
+   "spec": "Aluminium 480 x 144 x 18",
+   "qty": -1,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Metal bearer",
+   "spec": "Aluminium 175 x 50 x 16",
+   "qty": -2,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Metal bearer",
+   "spec": "Aluminium 440 x 50 x 16",
+   "qty": -1,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Right fixture slat",
+   "spec": "Aluminium 480 x 144 x 18",
+   "qty": -1,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Stage3TableHardboardCap",
+   "spec": "Hardboard 480 x 440 x 4",
+   "qty": -1,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y M6 anchor barrel",
+   "spec": "Steel dia 12 x 15",
+   "qty": -8,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y M6 anchor keeper",
+   "spec": "part 40 x 22 x 9",
+   "qty": -8,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y M6 anchor pack",
+   "spec": "Steel dia 12 x 7",
+   "qty": -8,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y M6 anchor square nut",
+   "spec": "Steel 10 x 10 x 5",
+   "qty": -8,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y table guide steel spacer",
+   "spec": "Steel dia 10 x 25",
+   "qty": -16,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "in M-24-S-P-Z-SL-Y0-X0, not in this build"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Ply chain arm",
+   "spec": "part 257 x 81 x 12",
+   "qty": 1,
+   "status": "Modify",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; x_plate.py",
+   "note": "was 251 x 81 x 12"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Option parts",
+   "item": "Y table ballnut steel spacer",
+   "spec": "Steel dia 10 x 12",
+   "qty": 4,
+   "status": "Modify",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; the layers",
+   "note": "was dia 10 x 21"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M3 x 8",
+   "qty": -4,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M5 x 12",
+   "qty": 4,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M5 x 16",
+   "qty": 51,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M5 x 20",
+   "qty": 12,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M5 x 30",
+   "qty": 4,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M5 x 45",
+   "qty": 16,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 20",
+   "qty": -28,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's; rail screw lengths from the plates' apply.report"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 25",
+   "qty": 28,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's; rail screw lengths from the plates' apply.report"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 35",
+   "qty": -32,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 40",
+   "qty": 30,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 50",
+   "qty": 2,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 55",
+   "qty": -2,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 60",
+   "qty": 2,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 16",
+   "qty": -2,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 20",
+   "qty": 6,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 25",
+   "qty": -12,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 30",
+   "qty": -4,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 40",
+   "qty": 4,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 7045 M3 x 16",
+   "qty": -16,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 7380-2 M5 x 25",
+   "qty": -4,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 7380-2 M5 x 45",
+   "qty": -16,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  },
+  {
+   "stage": "M-24-S-P-Z-SC-Y1-X1",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "large washer M6",
+   "qty": -8,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less M-24-S-P-Z-SL-Y0-X0's"
+  }
+ ],
+ "export_seconds": 151.9,
+ "sweep_seconds": 23.1,
+ "total_seconds": 155.5,
+ "step": false,
+ "built": "2026-12-10",
+ "built_from": {
+  "core": "M-24-S-P-Z-SL-Y0-X0",
+  "core_code": "M-24-S-P-Z-SL-Y0-X0",
+  "core_recipe_sha256": "357df01f8d9a7455665f0bc8b6eab0cbfcdff6db8e67013df757d011b7bf9bb7",
+  "sources": {
+   "build_options.py": "e5c48992f87d4142a7ea5ab45b8636ece496fa7e0fc00be967d96955cd450cf2",
+   "build_packed.py": "741e526e740b1c829c995e13e9ceb1a3825a3304fdb00165417fd253741c5633",
+   "steel_bed.py": "d1cf2a3034d154bcb8ac9c5e83522082fbb5b9a20c8132688e0ffb421e96fdf8",
+   "block_bars.py": "cf70b1bddab6cbb09d7de18c4c1e6f39276d0d37dcfe417721fbaef6fbf8a63a",
+   "y_plate.py": "4ec0aa92532fd20e1b5ab5f167c394e52e47bc0820af58b197ad138998e46931",
+   "x_plate.py": "35bef6eb8061a95229865264b38dcba9bb6ad4550d82fda366122d52bc054ea3",
+   "z_bars.py": "b1ba52e856364425370c0bb8bf871e7e4d89b00003d3ea8e2ef01158b7e1cf96",
+   "fastener_parts.py": "c895f808b38a2f4c70ba77568d6b694294cfc29cab0a6e9aaffce865350f9395",
+   "stops_x.py": "db4d06bd672f086090c6999b5b1d1d2cd240557a3b9f858eba28a9daddcb86b3",
+   "check_stops_x.py": "9ae0e27482e5e7ee5260f98f43002a93dee8fe2ae77a1a0f88b0a124a548cd71",
+   "check_stops_y.py": "02b61a178f98a64065ab2bc0131f8f1d1b70144a9af5d56fc640a7801299d24e",
+   "check_table.py": "2b92ccf9dd471bc840f534169204137ea7edb4e2cad5b682ea246e917163cb2f",
+   "tapped_frame.py": "8476b45a69622d0548525421db6f562144f1d1e6f3f1cc50b02ac3bc0c2cebbf",
+   "rhs-cut-list.csv": "5ba67217780849aa6e7f665c1afbb1ce2fc5ec4fb56129be37c8e029b9b5808d",
+   "rhs-drill-map.csv": "a448937c1296e370ed322cf895594bc56815340bc75d0de213c05b8be48c2016"
+  }
+ },
+ "method": "build_options.py: build_packed.compose('M-24-S-P-Z-SC-Y1-X1') = build_packed.core('M-24-S-P-Z-SL-Y0-X0') (M-24-S-P-Z-SL-Y0-X0) + the option layers (build_packed.options); checks as named. Export: build_base.export's steps without the STEP (export_native). The .sc was saved by an earlier run of this script at 2026-12-10 15:19 from this same recipe (the recipe file is unchanged since); it was re-verified here, not rebuilt."
+}

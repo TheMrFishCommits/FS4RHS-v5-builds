@@ -1,0 +1,1353 @@
+{
+ "matched_features": 4419,
+ "neutral": {
+  "boolean_ms": 101395.962,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 783,
+  "count": 0,
+  "interferences": [],
+  "ms": 11675.414,
+  "pairs_candidate": 1878,
+  "pairs_cleared": 619,
+  "pairs_excluded": 0,
+  "pairs_intersected": 1259,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+   {
+    "a": "Chain lower run",
+    "b": "Chain return",
+    "boolean_ms": 7498.812,
+    "ms": 7498.817,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Chain return",
+    "b": "Chain upper run",
+    "boolean_ms": 5485.348,
+    "ms": 5485.354,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam L",
+    "b": "Screw spine",
+    "boolean_ms": 3503.751,
+    "ms": 3503.757,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam R",
+    "b": "Screw spine",
+    "boolean_ms": 3224.679,
+    "ms": 3224.682,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Y beam R",
+    "b": "Y plate",
+    "boolean_ms": 2997.587,
+    "ms": 2997.591,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Screw spine",
+    "b": "Y plate",
+    "boolean_ms": 1885.335,
+    "ms": 1885.339,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Column R",
+    "b": "Bridge",
+    "boolean_ms": 1364.697,
+    "ms": 1364.703,
+    "tessellate_ms": 0.0
+   },
+   {
+    "a": "Column L",
+    "b": "Bridge",
+    "boolean_ms": 981.997,
+    "ms": 982.004,
+    "tessellate_ms": 0.0
+   }
+  ],
+  "tessellate_ms": 0.0,
+  "threads": 24,
+  "truncated": false,
+  "unchecked": []
+ },
+ "sha256": {
+  "P-24-A-A-A-DK-Y1-X0-W4.sc": "81ff69d5a1a9a1dcd6e4eb7b6ca55a3be3f851cca81485bdc773a91ceb93f699",
+  "P-24-A-A-A-DK-Y1-X0-W4.json": "0a6265568a10cb291fe7912cd278371d5dd55b763a4c452119a12ef548b1d6f9",
+  "P-24-A-A-A-DK-Y1-X0-W4-sweep.json": "171d4832d86fc3b176a5f0b6221cc389514878bbf13268304fc9cf20a136fa44"
+ },
+ "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+ "configuration": "P-24-A-A-A-G1-DK-Y1-X0-W4",
+ "option_row": "P66",
+ "option_key": "phase-b-p66",
+ "option_name": "Plywood starter, X aluminium lands, Y aluminium lands, Z aluminium lands, plywood deck, Y plate, 4 mm frame tubes",
+ "body_count": 783,
+ "soft_z_limit": {
+  "liftz": -54,
+  "mechanical": -60,
+  "continuous_check": {
+   "limit": -54,
+   "tool_bottom_at_liftz0": 342.0,
+   "tool_xy_region_table_local": [
+    -227.0,
+    -246.0,
+    227.0,
+    250.0
+   ],
+   "depths": {
+    "Stage3TableHardboardCap": 4,
+    "Stage3TablePlywoodDeck": 1,
+    "Left fixture slat": 1,
+    "Centre fixture slat": 1,
+    "Right fixture slat": 1
+   },
+   "inherited_from_zbar12": {
+    "Stage3TableHardboardCap": 1.0,
+    "Y M6 anchor pack": 1.0
+   },
+   "binding": [
+    {
+     "body": "Y M6 anchor 38 60 pack",
+     "lowest_tool_z": 288.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 1.0
+    },
+    {
+     "body": "Y M6 anchor 38 -60 pack",
+     "lowest_tool_z": 288.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 1.0
+    },
+    {
+     "body": "Y M6 anchor 112 60 pack",
+     "lowest_tool_z": 288.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 1.0
+    },
+    {
+     "body": "Y M6 anchor 112 -60 pack",
+     "lowest_tool_z": 288.0,
+     "cuttable_mm": 0,
+     "zbar12_allows_mm": 1.0
+    }
+   ]
+  },
+  "sweep_alone_lowest": -60,
+  "probes": {
+   "-60": [],
+   "-59": [],
+   "-58": [],
+   "-57": [],
+   "-56": [],
+   "-55": [],
+   "-54": []
+  },
+  "sweep_contacts": [
+   {
+    "pair": [
+     "Gauge tool",
+     "Stage3TableHardboardCap"
+    ],
+    "label": "gauge tool enters table at mechanical lower limit",
+    "poses": 25
+   }
+  ],
+  "tool_lowest_z": 288.0,
+  "rule": "lowest whole-mm LiftZ >= -60 with the sweep clean (travel_z set to twice the limit, so the sweep's 'gauge tool enters table' rule applies there) and no table body entered deeper than its cuttable depth anywhere over the table"
+ },
+ "steel_on_table": {
+  "kg": 0.5,
+  "bodies": 108,
+  "parts_over_50g": {},
+  "screws_and_small_parts_kg": 0.503
+ },
+ "checks": {
+  "layers": {
+   "ok": true,
+   "applied": [
+    "y_plate"
+   ],
+   "note": "each layer's own count self-check passed (they raise otherwise)"
+  },
+  "drilling": {
+   "ok": true,
+   "wall_stations": 295,
+   "map_rows": 254,
+   "plate_rows": 41,
+   "plate_rows_by_purpose": {
+    "Y plate fixing M5": 41
+   },
+   "file": "P-24-A-A-A-DK-Y1-X0-W4-drill-rows.csv"
+  },
+  "y_clearance": {
+   "ok": true,
+   "moving_bodies": 146,
+   "fixed_bodies": 216,
+   "pairs": 31536,
+   "minimum_mm": 2.0,
+   "intersections": [],
+   "bed_underside": "Y ply bearer -100",
+   "bed_underside_z": 255.0,
+   "drive_parts": {
+    "Y SYK MBA12-C": {
+     "mm": 4.0,
+     "moving": "Stage3TablePlywoodDeck",
+     "top_z": 266.0
+    },
+    "Y motor envelope": {
+     "mm": 5.35,
+     "moving": "Stage3TablePlywoodDeck",
+     "top_z": 264.65
+    },
+    "Y SYK FK12 flange": {
+     "mm": 7.0,
+     "moving": "Stage3TablePlywoodDeck",
+     "top_z": 263.0
+    },
+    "Y BF": {
+     "mm": 5.0,
+     "moving": "Y ply bearer -100",
+     "top_z": 254.0
+    }
+   },
+   "nearest": [
+    {
+     "moving": "Y ply bearer -100",
+     "fixed": "Y stop front M18 locknut 85",
+     "mm": 2.0
+    },
+    {
+     "moving": "Y ply bearer -100",
+     "fixed": "Y stop front M18 locknut 98",
+     "mm": 2.0
+    },
+    {
+     "moving": "Y ply bearer 100 R",
+     "fixed": "Y stop rear M18 locknut 85",
+     "mm": 2.0
+    },
+    {
+     "moving": "Y ply bearer 100 R",
+     "fixed": "Y stop rear M18 locknut 98",
+     "mm": 2.0
+    },
+    {
+     "moving": "Stage3TablePlywoodDeck",
+     "fixed": "Y SYK MBA12-C",
+     "mm": 4.0
+    },
+    {
+     "moving": "Stage3TablePlywoodDeck",
+     "fixed": "Column L",
+     "mm": 5.0
+    },
+    {
+     "moving": "Stage3TablePlywoodDeck",
+     "fixed": "Column R",
+     "mm": 5.0
+    },
+    {
+     "moving": "Stage3TableHardboardCap",
+     "fixed": "Column L",
+     "mm": 5.0
+    }
+   ],
+   "bed_underside_to": {
+    "Y SYK MBA12-C": 167.003,
+    "Y motor envelope": 242.0,
+    "Y SYK FK12 flange": 157.0,
+    "Y BF": 5.0
+   }
+  },
+  "y_sensor_targets": {
+   "ok": true,
+   "sensing_zone_mm": 8.0,
+   "front": {
+    "face_x": 124.0,
+    "axis_y_z": [
+     -372.0,
+     239.0
+    ],
+    "blocks_seen_at_tabley": {
+     "Y block 150 -1": [
+      -261.25,
+      -239.75
+     ]
+    },
+    "other_metal_in_zone": {
+     "Y table guide 134 -118 M5 shank": [
+      -261.25,
+      -246.555
+     ]
+    },
+    "false_targets": [],
+    "nearest_other_metal_within_12mm": [
+     {
+      "body": "Y levelling shim 134 -118",
+      "mm": 5.657,
+      "material": "Steel"
+     },
+     {
+      "body": "Y guide pad 150 -100",
+      "mm": 6.021,
+      "material": "#577281"
+     },
+     {
+      "body": "Y table guide 134 -118 steel spacer",
+      "mm": 6.727,
+      "material": "Steel"
+     },
+     {
+      "body": "Y ply bearer -100",
+      "mm": 7.0,
+      "material": "Hardboard"
+     }
+    ]
+   },
+   "rear": {
+    "face_x": 124.0,
+    "axis_y_z": [
+     376.0,
+     239.0
+    ],
+    "blocks_seen_at_tabley": {
+     "Y block 150 1": [
+      239.75,
+      261.25
+     ]
+    },
+    "other_metal_in_zone": {
+     "Y table guide 134 118 M5 shank": [
+      246.555,
+      261.25
+     ]
+    },
+    "false_targets": [],
+    "nearest_other_metal_within_12mm": [
+     {
+      "body": "Y levelling shim 134 118",
+      "mm": 5.657,
+      "material": "Steel"
+     },
+     {
+      "body": "Y guide pad 150 100",
+      "mm": 6.021,
+      "material": "#577281"
+     },
+     {
+      "body": "Y table guide 134 118 steel spacer",
+      "mm": 6.727,
+      "material": "Steel"
+     },
+     {
+      "body": "Y ply bearer 100 R",
+      "mm": 7.0,
+      "material": "Hardboard"
+     }
+    ]
+   }
+  },
+  "x_sensor": {
+   "ok": true,
+   "left_sensor_base_y_z": [
+    179.0,
+    601.0
+   ],
+   "expected": [
+    179.0,
+    601.0
+   ]
+  },
+  "sweep": {
+   "ok": true,
+   "poses": 217,
+   "bodies": 783,
+   "seconds": 151.9,
+   "contacts": [
+    {
+     "pair": [
+      "Gauge tool",
+      "Stage3TableHardboardCap"
+     ],
+     "label": "gauge tool enters table at mechanical lower limit",
+     "poses": 25
+    }
+   ]
+  },
+  "x_stops": {
+   "ok": true,
+   "poses": 93,
+   "unexpected": [],
+   "access_hits": [],
+   "target_position": [
+    {
+     "end": "L",
+     "tip": [
+      -565.25,
+      179.0,
+      601
+     ],
+     "working_X": -480,
+     "nominal_target_trip": -482,
+     "core_leading_edge_at_trip": -565.25,
+     "rail_pole_edge_gap": 15.0,
+     "land_pole_edge_gap": 5.0,
+     "carriage_proxy_gap_at_trip": 3.0
+    },
+    {
+     "end": "R",
+     "tip": [
+      309.25,
+      172.0,
+      601
+     ],
+     "working_X": 224,
+     "nominal_target_trip": 226,
+     "core_leading_edge_at_trip": 309.25,
+     "rail_pole_edge_gap": 15.0,
+     "land_pole_edge_gap": 7.071,
+     "carriage_proxy_gap_at_trip": 3.0
+    }
+   ],
+   "error": null,
+   "checked_as": "steel"
+  },
+  "y_stops": {
+   "ok": true,
+   "checked_pairs": 10857,
+   "slide_configurations": 72,
+   "intersections": [],
+   "lane_hits": [],
+   "carriage_detection": [
+    {
+     "end": "front",
+     "carriage_centre": -98.0,
+     "nominal_nose": [
+      124,
+      -372,
+      239.0
+     ],
+     "metal_edge_crosses_sensor_centre_at": -248.75,
+     "minimum_other_carriage_clearance_to_sensor_disc_y": 178.5
+    },
+    {
+     "end": "rear",
+     "carriage_centre": 102.0,
+     "nominal_nose": [
+      124,
+      376,
+      239.0
+     ],
+     "metal_edge_crosses_sensor_centre_at": 248.75,
+     "minimum_other_carriage_clearance_to_sensor_disc_y": 178.5
+    }
+   ]
+  },
+  "fasteners": {
+   "ok": true,
+   "rail_screws": {
+    "X": 32,
+    "Y": 28,
+    "Z": 48
+   },
+   "rail_screw_lengths": [
+    {
+     "layer": "y_plate",
+     "screw": "Y rail screw",
+     "old": "M5 x 35",
+     "new": "M5 x 40",
+     "qty": 28
+    }
+   ],
+   "layer_screws_held_back": 41,
+   "inserted": 639,
+   "unclassified": [
+    "Table cap retaining screw 1 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+    "Table cap retaining screw 2 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+    "Table cap retaining screw 3 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+    "Table cap retaining screw 4 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+    "Table anchor keeper retaining screw 1 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 2 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 3 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 4 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 5 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 6 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 7 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 8 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 9 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 10 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 11 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 12 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 13 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 14 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 15 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+    "Table anchor keeper retaining screw 16 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]"
+   ],
+   "core_rail_screws": {
+    "X": 32,
+    "Y": 28,
+    "Z": 48
+   }
+  },
+  "neutral": {
+   "ok": true,
+   "interferences": 0,
+   "bodies_checked": 783,
+   "budget_s": 240.0,
+   "ms": 11675.414,
+   "matched_features": 4419
+  },
+  "regression": {
+   "ok": true,
+   "stages": {
+    "starter": true,
+    "metal": true,
+    "spaced": true,
+    "metal12": true,
+    "spaced12": true,
+    "steel": true,
+    "steelz": true,
+    "steel12": true,
+    "steelz12": true,
+    "zbar": true,
+    "zbar12": true
+   }
+  }
+ },
+ "ok": true,
+ "layers": {
+  "y_plate": {
+   "plate": {
+    "name": "Y plate",
+    "x": [
+     -225.0,
+     225.0
+    ],
+    "y": [
+     -424.0,
+     476.0
+    ],
+    "z": [
+     200.0,
+     206.0
+    ]
+   },
+   "lifted": {
+    "table": 167,
+    "fixed": 92,
+    "fixed_bodies": [
+     "Y BF",
+     "Y BF 6000ZZ bearing",
+     "Y BF foot -23 0 head pack",
+     "Y BF foot -23 0 screw",
+     "Y BF foot 23 0 head pack",
+     "Y BF foot 23 0 screw",
+     "Y BF journal",
+     "Y FK cartridge M4 -1 -1",
+     "Y FK cartridge M4 -1 1",
+     "Y FK cartridge M4 1 -1",
+     "Y FK cartridge M4 1 1",
+     "Y FK12 collar 1",
+     "Y FK12 collar 2",
+     "Y FK12 locknut",
+     "Y FK12 precision journal",
+     "Y M12x1 shaft thread envelope",
+     "Y MBA foot -25 30 screw",
+     "Y MBA foot -25 50 screw",
+     "Y MBA foot 25 30 screw",
+     "Y MBA foot 25 50 screw",
+     "Y SGL34C flex section",
+     "Y SGL34C motor hub",
+     "Y SGL34C screw hub",
+     "Y SYK FK12 bearing barrel",
+     "Y SYK FK12 flange",
+     "Y SYK MBA12-C",
+     "Y floating bush -339.5 -23.0",
+     "Y floating bush -339.5 23.0",
+     "Y floating seat",
+     "Y guide bush -1 0",
+     "Y guide bush -1 1",
+     "Y guide bush -1 10",
+     "Y guide bush -1 11",
+     "Y guide bush -1 12",
+     "Y guide bush -1 13",
+     "Y guide bush -1 2",
+     "Y guide bush -1 3",
+     "Y guide bush -1 4",
+     "Y guide bush -1 5",
+     "Y guide bush -1 6",
+     "Y guide bush -1 7",
+     "Y guide bush -1 8",
+     "Y guide bush -1 9",
+     "Y guide bush 1 0",
+     "Y guide bush 1 1",
+     "Y guide bush 1 10",
+     "Y guide bush 1 11",
+     "Y guide bush 1 12",
+     "Y guide bush 1 13",
+     "Y guide bush 1 2",
+     "Y guide bush 1 3",
+     "Y guide bush 1 4",
+     "Y guide bush 1 5",
+     "Y guide bush 1 6",
+     "Y guide bush 1 7",
+     "Y guide bush 1 8",
+     "Y guide bush 1 9",
+     "Y land -1",
+     "Y land 1",
+     "Y motor bush 389.5 -25",
+     "Y motor bush 389.5 25",
+     "Y motor bush 409.5 -25",
+     "Y motor bush 409.5 25",
+     "Y motor envelope",
+     "Y motor face shim",
+     "Y motor register",
+     "Y motor seat",
+     "Y motor shaft",
+     "Y rail -1",
+     "Y rail 1",
+     "Y seat M6x16 -48 -360.5 head",
+     "Y seat M6x16 -48 -360.5 shank",
+     "Y seat M6x16 -48 -392.5 head",
+     "Y seat M6x16 -48 -392.5 shank",
+     "Y seat M6x16 48 -360.5 head",
+     "Y seat M6x16 48 -360.5 shank",
+     "Y seat M6x16 48 -392.5 head",
+     "Y seat M6x16 48 -392.5 shank",
+     "Y shaft coupling journal",
+     "Y stop front LJ18 body envelope",
+     "Y stop front M18 locknut 85",
+     "Y stop front M18 locknut 98",
+     "Y stop front holder M6",
+     "Y stop front holder M6 top washer",
+     "Y stop front sensor holder",
+     "Y stop rear LJ18 body envelope",
+     "Y stop rear M18 locknut 85",
+     "Y stop rear M18 locknut 98",
+     "Y stop rear holder M6",
+     "Y stop rear holder M6 top washer",
+     "Y stop rear sensor holder",
+     "Y thread envelope"
+    ]
+   },
+   "screw_changes": [
+    {
+     "screw": "Y BF foot",
+     "thread": "M5",
+     "old": "M5 x 45",
+     "new": "M5 x 50",
+     "qty": 2,
+     "tip_past_inside_face_mm": 3.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y MBA foot",
+     "thread": "M6",
+     "old": "M6 x 35",
+     "new": "M6 x 40",
+     "qty": 4,
+     "tip_past_inside_face_mm": 5.5,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y seat M6x20",
+     "thread": "M6",
+     "old": "M6 x 16",
+     "new": "M6 x 20",
+     "qty": 4,
+     "tip_past_inside_face_mm": 5.0,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y stop front holder M6",
+     "thread": "M6",
+     "old": "M6 x 16",
+     "new": "M6 x 20",
+     "qty": 1,
+     "tip_past_inside_face_mm": 2.4,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y stop rear holder M6",
+     "thread": "M6",
+     "old": "M6 x 16",
+     "new": "M6 x 20",
+     "qty": 1,
+     "tip_past_inside_face_mm": 2.4,
+     "in_recipe": true
+    },
+    {
+     "screw": "Y rail screw",
+     "thread": "M5",
+     "old": "M5 x 35",
+     "new": "M5 x 40",
+     "qty": 28,
+     "tip_past_inside_face_mm": 5.0,
+     "in_recipe": false,
+     "note": "drawn by fastener_parts.py from the rail counterbores; the driver sets the new length"
+    }
+   ],
+   "renamed": {
+    "Y seat M6x16 -48 -392.5 head": "Y seat M6x20 -48 -392.5 head",
+    "Y seat M6x16 -48 -392.5 shank": "Y seat M6x20 -48 -392.5 shank",
+    "Y seat M6x16 -48 -360.5 head": "Y seat M6x20 -48 -360.5 head",
+    "Y seat M6x16 -48 -360.5 shank": "Y seat M6x20 -48 -360.5 shank",
+    "Y seat M6x16 48 -392.5 head": "Y seat M6x20 48 -392.5 head",
+    "Y seat M6x16 48 -392.5 shank": "Y seat M6x20 48 -392.5 shank",
+    "Y seat M6x16 48 -360.5 head": "Y seat M6x20 48 -360.5 head",
+    "Y seat M6x16 48 -360.5 shank": "Y seat M6x20 48 -360.5 shank"
+   },
+   "added": [
+    {
+     "item": "Steel plate 450 x 900 x 6",
+     "qty": 1,
+     "body": "Y plate"
+    },
+    {
+     "item": "Countersunk screw ISO 10642 M5 x 16",
+     "qty": 41,
+     "note": "flush in the plate, into new M5 taps in the tube tops, tips 5 mm past the inside face"
+    }
+   ],
+   "plate_holes": {
+    "clearance": 40,
+    "grout_ports": 3,
+    "countersunk": 41
+   },
+   "drill_rows": [
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -200.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam L",
+     "top",
+     -100.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     -50.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Screw spine",
+     "top",
+     50.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     100.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     -400.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     -260.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     -120.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     20.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     160.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     300.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ],
+    [
+     "Y beam R",
+     "top",
+     200.0,
+     440.0,
+     200.0,
+     "Z",
+     -1,
+     4.2,
+     "Y plate fixing M5"
+    ]
+   ],
+   "board": null
+  }
+ },
+ "fasteners": {
+  "inserted": 639,
+  "rail_screw_corrections": [
+   {
+    "layer": "y_plate",
+    "screw": "Y rail screw",
+    "old": "M5 x 35",
+    "new": "M5 x 40",
+    "qty": 28
+   }
+  ],
+  "unclassified": [
+   "Table cap retaining screw 1 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+   "Table cap retaining screw 2 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+   "Table cap retaining screw 3 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+   "Table cap retaining screw 4 [((275.5, 285.0, 2.45), 'shank'), ((285.0, 285.9, 3.5), 'other'), ((285.9, 286.06, 3.8), 'cs'), ((286.06, 286.21999999999997, 4.12000000000005), 'cs'), ((286.22, 286.38000000000005, 4.439999999999986), 'cs'), ((286.38, 286.53999999999996, 4.760000000000036), 'cs'), ((286.54, 286.70000000000005, 5.0799999999999725), 'cs'), ((286.7, 286.86, 5.400000000000023), 'cs'), ((286.86, 287.02, 5.720000000000073), 'cs'), ((287.02, 287.18, 6.040000000000009), 'cs'), ((287.18, 287.34, 6.360000000000059), 'cs'), ((287.34, 287.5, 6.679999999999995), 'cs')]",
+   "Table anchor keeper retaining screw 1 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 2 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 3 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 4 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 5 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 6 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 7 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 8 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 9 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 10 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 11 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 12 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 13 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 14 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 15 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]",
+   "Table anchor keeper retaining screw 16 [((255.4, 258.0, 7), 'hex'), ((258.0, 267.0, 3.5), 'other'), ((267.0, 274.0, 2.45), 'shank')]"
+  ]
+ },
+ "purchase_delta": [
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Option parts",
+   "item": "Y plate",
+   "spec": "Steel 900 x 450 x 6",
+   "qty": 1,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py; y_plate.py",
+   "note": "new body in this build"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 10642 M5 x 16",
+   "qty": 41,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 35",
+   "qty": -28,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 40",
+   "qty": 28,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 45",
+   "qty": -2,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M5 x 50",
+   "qty": 2,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 16",
+   "qty": -2,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 20",
+   "qty": 6,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 35",
+   "qty": -4,
+   "status": "Remove from planned stock",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  },
+  {
+   "stage": "P-24-A-A-A-DK-Y1-X0-W4",
+   "assembly": "Fasteners (fastener_parts.py plan)",
+   "item": "Fastener",
+   "spec": "ISO 4762 M6 x 40",
+   "qty": 4,
+   "status": "Buy",
+   "source": "bootstrap-print/base-ties/packed-v5/build_options.py",
+   "note": "fastener plan of this build less P-24-A-A-A-DK-Y0-X0-W4's"
+  }
+ ],
+ "export_seconds": 202.2,
+ "sweep_seconds": 151.9,
+ "total_seconds": 205.6,
+ "step": false,
+ "built": "2026-12-11",
+ "built_from": {
+  "core": "P-24-A-A-A-DK-Y0-X0-W4",
+  "core_code": "P-24-A-A-A-DK-Y0-X0-W4",
+  "core_recipe_sha256": "ff53f4e9b43ba6c6e918c75dd35a7d7a84a9529bd3b01ae63eaf23b6d3cff1a0",
+  "sources": {
+   "build_options.py": "dc8d71d91a1dbdc638c853b6c42f011a6648640de221dc419b29a6d38084c29a",
+   "build_packed.py": "89cbb0982064209a659291b2a5bfabc6d7f952831750567656bc606761fefac6",
+   "steel_bed.py": "d1cf2a3034d154bcb8ac9c5e83522082fbb5b9a20c8132688e0ffb421e96fdf8",
+   "lands_bed.py": "7c270da496166121f7ebad4e45deb09c1d36d7647bcf868fe18878d1fc5e6b7c",
+   "plate_bed.py": "e35dc59611078e09bc9a7950ba383ab42154b80d9bda3dea10c3f090b12088d3",
+   "metal_deck.py": "72febd992b1c9d5b1c07bbb8ce7d6ae67662944d6dfc963773a647a288b0d1c2",
+   "block_bars.py": "45dd41be99c274cb7f610431460c144b429f11d4e0c4eaf6916590751d337ee8",
+   "crossbar_block_bars.py": "47f83a7518c078763b44d4c8296f87880ee05974a9321a57eb3506858a6c4eda",
+   "y_plate.py": "4ec0aa92532fd20e1b5ab5f167c394e52e47bc0820af58b197ad138998e46931",
+   "x_plate.py": "35bef6eb8061a95229865264b38dcba9bb6ad4550d82fda366122d52bc054ea3",
+   "starter_table.py": "a764f2c89b98b7b1934f66c389efd6f8ef96ab56522d2652518bad8ce5af8ee8",
+   "starter_pads.py": "714d633b14b33be3a91ae52a2a1c1009b2c36d2c55ff9b7213d881b1e73d561b",
+   "starter_z_bars.py": "b979731fb4489f4679332e0720c023553cc2e59d003b17af51b71ace5c3c4de4",
+   "starter_block_bars.py": "3b10bf30d80adf1d68d13c96a652532f6ba61803e31310da5daf3c9d8e856033",
+   "starter_beds.py": "896a005a6200690adb534edd2401c330d4028bfc8c7f0e328d935220cff1179f",
+   "tapped_rails.py": "532778256802642c0595822b751a8a36367579c96ff55ddd0de6024db737501a",
+   "z_bars.py": "b1ba52e856364425370c0bb8bf871e7e4d89b00003d3ea8e2ef01158b7e1cf96",
+   "fastener_parts.py": "a889ce9b0b84578c37a8311bfdea9f0462bac640ff01c7ffc00d2c2001471716",
+   "stops_x.py": "db4d06bd672f086090c6999b5b1d1d2cd240557a3b9f858eba28a9daddcb86b3",
+   "check_stops_x.py": "9ae0e27482e5e7ee5260f98f43002a93dee8fe2ae77a1a0f88b0a124a548cd71",
+   "check_stops_y.py": "02b61a178f98a64065ab2bc0131f8f1d1b70144a9af5d56fc640a7801299d24e",
+   "check_table.py": "2b92ccf9dd471bc840f534169204137ea7edb4e2cad5b682ea246e917163cb2f",
+   "tapped_frame.py": "8476b45a69622d0548525421db6f562144f1d1e6f3f1cc50b02ac3bc0c2cebbf",
+   "rhs-cut-list.csv": "5ba67217780849aa6e7f665c1afbb1ce2fc5ec4fb56129be37c8e029b9b5808d",
+   "rhs-drill-map.csv": "a448937c1296e370ed322cf895594bc56815340bc75d0de213c05b8be48c2016"
+  }
+ },
+ "method": "build_options.py: build_packed.compose('P-24-A-A-A-DK-Y1-X0-W4') = build_packed.core('P-24-A-A-A-DK-Y0-X0-W4') (P-24-A-A-A-DK-Y0-X0-W4) + the option layers (build_packed.options); checks as named. Export: build_base.export's steps without the STEP (export_native). The .sc was saved by an earlier run of this script at 2026-12-11 05:42 from this same recipe (the recipe file is unchanged since); it was re-verified here, not rebuilt."
+}

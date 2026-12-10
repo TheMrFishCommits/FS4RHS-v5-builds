@@ -165,9 +165,20 @@ def ports(member, t):
     return out
 
 
+def set_wall(wall):
+    """Stream 6: the cores inside another wall (4 mm: outside corner R10, inside R6), as for the 5 mm default."""
+    global T, R_OUT, R_IN
+    T, R_OUT = float(wall), 2.5*wall
+    R_IN = R_OUT - T
+
+
 def build():
     T_ = tubes()
-    machine = json.loads((V5/"metal.json").read_bytes())["commands"]
+    if T == 5.0:
+        machine = json.loads((V5/"metal.json").read_bytes())["commands"]
+    else:                                            # stream 6: the tubes and M12 stacks at this wall
+        import build_packed
+        machine = build_packed.stage_commands("metal", wall=int(T))
     with (V5/"rhs-drill-map.csv").open(newline="") as f:
         rows = list(csv.DictReader(f))
     cmds = [c for c in machine if c["command"] == "parameters.add"]
@@ -201,11 +212,13 @@ def volumes(cmds):
     return out
 
 
-def main(export=False):
+def main(export=False, wall=5):
+    set_wall(wall)
+    tag = "" if wall == 5 else f"-w{wall}"
     cmds, T_ = build()
-    (HERE/"frame-grout.json").write_text(json.dumps(dict(commands=cmds), separators=(",", ":")))
+    (HERE/f"frame-grout{tag}.json").write_text(json.dumps(dict(commands=cmds), separators=(",", ":")))
     vol = volumes(cmds)
-    with (HERE/"grout-volumes.csv").open("w", newline="") as f:
+    with (HERE/f"grout-volumes{tag}.csv").open("w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["Member", "Tier", "Options", "Grout litres", "Grout kg", "Bags of 20 kg"])
         for m, v in vol.items():
@@ -219,13 +232,15 @@ def main(export=False):
         v = sum(v for m, v in vol.items() if TIERS[m] in tiers)
         print(f"option {o}: {v/1e6:.1f} L, {v*DENSITY:.0f} kg, {v/1e6/BAG_LITRES:.1f} bags")
     if export:
-        recipe = HERE/"frame-grout.json"
+        recipe = HERE/f"frame-grout{tag}.json"
         subprocess.run([str(CLI), "run", str(recipe), "--quiet", "--save", str(recipe.with_suffix(".sc")),
                         "--out", str(recipe.with_suffix(".step"))], check=True)
-        print("wrote frame-grout.sc and frame-grout.step")
+        print(f"wrote frame-grout{tag}.sc and frame-grout{tag}.step")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--export", action="store_true")
-    main(ap.parse_args().export)
+    ap.add_argument("--wall", type=int, default=5, choices=(5, 4), help="RHS wall, mm (stream 6: 4 writes *-w4 files)")
+    a = ap.parse_args()
+    main(a.export, a.wall)

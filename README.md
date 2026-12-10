@@ -4,6 +4,8 @@ Generated build files of the FS4RHS v5 CNC machine design: the versions and opti
 files (`.sc`), STEP models, build recipes (`.json`), release records, motion sweeps and stiffness (FE) summary
 tables, plus the grout overlay. They are the files linked from the design's web configurator.
 
+**[Open the 3D configurator](https://claude.ai/artifact/92PwEkdMUWqK6wa4ikc66R)** to explore every version and option.
+
 ## Layout
 
 Paths are relative to the design folder and are kept exactly as the configurator links them:

@@ -1,0 +1,2276 @@
+{
+ "schema": 1,
+ "generated": "2026-12-11T06:46:01",
+ "command": "python -B configurator/tools/interfaces.py (from packed-v5, in the project venv)",
+ "threshold_mm": 20.0,
+ "method": "- Each built stage's recipe is read as boxes: every new or join command of a body is one box (its envelope at the\n  neutral pose; cuts are ignored, so a box is never smaller than the solid it bounds). Every box carries the motion\n  of its own command (d position / d pose for HeadX, TableY, LiftZ, as verify_starter.sweep reads it), so the cable\n  chain's runs, cut at a place that follows HeadX / 2, are swept as they move.\n- For two boxes the relative displacement over the whole pose range (build_packed.cfg verification positions:\n  HeadX -480 to 224, TableY -245 to 245, LiftZ -60 to 60, every combination, not only the 217 grid poses) is an\n  interval per axis; the second box is extruded by it, and the gap is the Euclidean distance between the two boxes.\n  This is an upper bound on how close they come, so the list can only be too long, never too short.\n- A pair of part sets is an interface when two of their boxes come within THRESHOLD (20 mm) in any built stage.\n- Its key fields: the union of the two part sets' keys, plus the stack-offset token of each stack group (ybase:\n  yplate, head: xplate) that moves one of the two and not the other. A tuple is the pair and the values of those\n  fields in a code. A code is covered when each of its tuples is in a code whose checks pass.",
+ "rules_sha256": "fb7dc2f85ebb18b5d1215b319339128d01b1f8764de3999962f7117f54c5c0e5",
+ "stages": 98,
+ "partsets": 18,
+ "pairs_possible": 153,
+ "interfaces": 58,
+ "seconds": 15.0,
+ "recipe_bodies_in_no_partset": {},
+ "hand_groups": {
+  "Frame drilling (drill rows in the frame tubes)": [
+   "plates",
+   "xplate",
+   "yplate"
+  ],
+  "Soft Z (tool reach, board screws, soft Z)": [
+   "bed",
+   "plates",
+   "yplate"
+  ],
+  "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)": [
+   "bed",
+   "y",
+   "yplate"
+  ],
+  "Head on the bridge (X sensor, X stops; tool setter)": [
+   "plates",
+   "x",
+   "xplate"
+  ],
+  "Saddle (X and Z supports in the saddle)": [
+   "plates",
+   "x",
+   "z"
+  ]
+ },
+ "comparison": {
+  "inside": [
+   {
+    "id": "xdrive~xstops",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ]
+   },
+   {
+    "id": "xdrive~xplate",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ]
+   },
+   {
+    "id": "xstops~xplate",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ]
+   },
+   {
+    "id": "ybars~bedtop",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ]
+   }
+  ],
+  "later_tokens_only": [
+   {
+    "id": "frame~ybeams",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Soft Z (tool reach, board screws, soft Z)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~bridge",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~ydrive",
+    "groups": [
+     "Soft Z (tool reach, board screws, soft Z)",
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~xdrive",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~xstops",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~head",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~xsup",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~ysup",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~bed",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~bedtop",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~yplate",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "frame~xplate",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Soft Z (tool reach, board screws, soft Z)",
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)",
+     "Head on the bridge (X sensor, X stops; tool setter)",
+     "Saddle (X and Z supports in the saddle)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "ybeams~setter",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "ybeams~ydrive",
+    "groups": [
+     "Soft Z (tool reach, board screws, soft Z)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "bridge~xdrive",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "bridge~xstops",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "bridge~xsup",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "bridge~xplate",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "wall"
+    ]
+   },
+   {
+    "id": "setter~head",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "ydrive~ysup",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "ydrive~ybars",
+    "groups": [
+     "Soft Z (tool reach, board screws, soft Z)",
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "ydrive~bed",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "ydrive~bedtop",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "ydrive~yplate",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build",
+     "wall"
+    ]
+   },
+   {
+    "id": "xdrive~head",
+    "groups": [
+     "Frame drilling (drill rows in the frame tubes)",
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xdrive~saddle",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xdrive~xsup",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xstops~head",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xstops~saddle",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xstops~xsup",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "head~saddle",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "head~xsup",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "saddle~xsup",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)",
+     "Saddle (X and Z supports in the saddle)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "saddle~zsup",
+    "groups": [
+     "Saddle (X and Z supports in the saddle)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "splate~zsup",
+    "groups": [
+     "Saddle (X and Z supports in the saddle)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xsup~zsup",
+    "groups": [
+     "Saddle (X and Z supports in the saddle)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "xsup~xplate",
+    "groups": [
+     "Head on the bridge (X sensor, X stops; tool setter)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "ysup~ybars",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "ysup~bed",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "ysup~bedtop",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "ysup~yplate",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "ybars~bed",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build"
+    ]
+   },
+   {
+    "id": "bed~bedtop",
+    "groups": [
+     "Table on the Y base (clearance under the bed, Y sensor targets, Y stops)"
+    ],
+    "extra": [
+     "build"
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "id": "ybeams~ysup",
+    "tokens": [
+     "bed",
+     "build",
+     "plates",
+     "wall",
+     "y",
+     "yplate"
+    ],
+    "nearest_group": "Soft Z (tool reach, board screws, soft Z)",
+    "not_in_it": [
+     "build",
+     "wall",
+     "y"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "zbar12",
+     "bodies": [
+      "Y beam L",
+      "Y rail -1"
+     ]
+    }
+   },
+   {
+    "id": "ybeams~yplate",
+    "tokens": [
+     "build",
+     "plates",
+     "wall",
+     "y",
+     "yplate"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "build",
+     "wall",
+     "y"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "M-12-A-A-A-DK-Y1-X1",
+     "bodies": [
+      "Y beam L",
+      "Y plate"
+     ]
+    }
+   },
+   {
+    "id": "setter~bed",
+    "tokens": [
+     "bed",
+     "build",
+     "plates",
+     "xplate",
+     "y",
+     "yplate"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "bed",
+     "build",
+     "y"
+    ],
+    "min_mm": 9.434,
+    "nearest": {
+     "stage": "zbar12-P-SL-Y0-X1",
+     "bodies": [
+      "Tool setter bracket",
+      "Metal bearer -100"
+     ]
+    }
+   },
+   {
+    "id": "setter~yplate",
+    "tokens": [
+     "build",
+     "plates",
+     "xplate",
+     "y"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "build",
+     "y"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "M-12-A-A-A-DK-Y1-X1",
+     "bodies": [
+      "Tool setter bracket",
+      "Y plate"
+     ]
+    }
+   },
+   {
+    "id": "ydrive~head",
+    "tokens": [
+     "bed",
+     "build",
+     "plates",
+     "wall",
+     "xplate",
+     "yplate"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "bed",
+     "build",
+     "wall"
+    ],
+    "min_mm": 14.0,
+    "nearest": {
+     "stage": "M-12-A-A-A-DK-Y1-X1",
+     "bodies": [
+      "Y machined nut pickup",
+      "Gauge tool"
+     ]
+    }
+   },
+   {
+    "id": "xdrive~zsup",
+    "tokens": [
+     "build",
+     "plates",
+     "xplate",
+     "z"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "build",
+     "z"
+    ],
+    "min_mm": 16.401,
+    "nearest": {
+     "stage": "metal12",
+     "bodies": [
+      "X nut housing",
+      "Z land 1"
+     ]
+    }
+   },
+   {
+    "id": "xstops~zsup",
+    "tokens": [
+     "build",
+     "plates",
+     "x",
+     "xplate",
+     "z"
+    ],
+    "nearest_group": "Head on the bridge (X sensor, X stops; tool setter)",
+    "not_in_it": [
+     "build",
+     "z"
+    ],
+    "min_mm": 9.978,
+    "nearest": {
+     "stage": "P-24-A-A-A-DK-Y0-X0-W4",
+     "bodies": [
+      "X stop R sensor bracket",
+      "Z guide back bush 1 3"
+     ]
+    }
+   },
+   {
+    "id": "head~splate",
+    "tokens": [
+     "build",
+     "plates",
+     "xplate",
+     "z"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "build",
+     "z"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "zbar12",
+     "bodies": [
+      "Z SYK MBA12-C",
+      "Spindle plate"
+     ]
+    }
+   },
+   {
+    "id": "head~zsup",
+    "tokens": [
+     "build",
+     "plates",
+     "xplate",
+     "z"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "build",
+     "z"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "zbar12",
+     "bodies": [
+      "Z limit lower LJ18 sensor",
+      "Z limit lower printed carriage sensor holder"
+     ]
+    }
+   },
+   {
+    "id": "head~bed",
+    "tokens": [
+     "bed",
+     "build",
+     "plates",
+     "xplate",
+     "y",
+     "yplate"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "bed",
+     "build",
+     "y"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "zbar12",
+     "bodies": [
+      "Gauge tool",
+      "Y M6 anchor -112 -60 pack"
+     ]
+    }
+   },
+   {
+    "id": "head~bedtop",
+    "tokens": [
+     "bed",
+     "build",
+     "plates",
+     "xplate",
+     "y",
+     "yplate"
+    ],
+    "nearest_group": "Frame drilling (drill rows in the frame tubes)",
+    "not_in_it": [
+     "bed",
+     "build",
+     "y"
+    ],
+    "min_mm": 0.0,
+    "nearest": {
+     "stage": "M-12-A-A-A-S4-Y0-X0",
+     "bodies": [
+      "Gauge tool",
+      "Sacrificial board"
+     ]
+    }
+   }
+  ]
+ },
+ "pairs": [
+  {
+   "id": "frame~ybeams",
+   "a": "frame",
+   "b": "ybeams",
+   "fields": [
+    "wall",
+    "plates",
+    "yplate"
+   ],
+   "tokens": [
+    "plates",
+    "wall",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Base tie 1",
+     "Y beam L"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~bridge",
+   "a": "frame",
+   "b": "bridge",
+   "fields": [
+    "wall",
+    "xplate"
+   ],
+   "tokens": [
+    "wall",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Column L",
+     "Bridge"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~ydrive",
+   "a": "frame",
+   "b": "ydrive",
+   "fields": [
+    "wall",
+    "build",
+    "deck",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Base tie 1",
+     "Screw spine"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~xdrive",
+   "a": "frame",
+   "b": "xdrive",
+   "fields": [
+    "wall",
+    "xplate"
+   ],
+   "tokens": [
+    "wall",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "End cap Bridge right",
+     "X SYK MBA12-C"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~xstops",
+   "a": "frame",
+   "b": "xstops",
+   "fields": [
+    "wall",
+    "plates",
+    "xclass",
+    "xplate"
+   ],
+   "tokens": [
+    "plates",
+    "wall",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 9.93,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "End cap Bridge left",
+     "X stop L terminal rail screw"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~head",
+   "a": "frame",
+   "b": "head",
+   "fields": [
+    "wall",
+    "build",
+    "plates",
+    "xplate"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "wall",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Flange moving 355",
+     "Ply chain arm"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~xsup",
+   "a": "frame",
+   "b": "xsup",
+   "fields": [
+    "wall",
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "wall",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 4.1,
+   "nearest": {
+    "stage": "M-12-P-P-Z-DK-Y1-X0-W4",
+    "bodies": [
+     "End cap Bridge left",
+     "X rail -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~ysup",
+   "a": "frame",
+   "b": "ysup",
+   "fields": [
+    "wall",
+    "build",
+    "deck",
+    "y",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 6.482,
+   "nearest": {
+    "stage": "P-24-S-S-S-DK-Y0-X0",
+    "bodies": [
+     "End cap Y beam L front",
+     "Y land -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "frame~bed",
+   "a": "frame",
+   "b": "bed",
+   "fields": [
+    "wall",
+    "build",
+    "bed",
+    "yclass",
+    "ybar",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 5.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Column L",
+     "Left fixture slat"
+    ]
+   },
+   "stages_within": 74
+  },
+  {
+   "id": "frame~bedtop",
+   "a": "frame",
+   "b": "bedtop",
+   "fields": [
+    "wall",
+    "bed",
+    "yplate",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 5.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-S4-Y0-X0",
+    "bodies": [
+     "Column L",
+     "Steel bed lower sheet"
+    ]
+   },
+   "stages_within": 35
+  },
+  {
+   "id": "frame~yplate",
+   "a": "frame",
+   "b": "yplate",
+   "fields": [
+    "wall",
+    "build",
+    "yclass"
+   ],
+   "tokens": [
+    "build",
+    "wall",
+    "y"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Column L",
+     "Y plate"
+    ]
+   },
+   "stages_within": 38
+  },
+  {
+   "id": "frame~xplate",
+   "a": "frame",
+   "b": "xplate",
+   "fields": [
+    "wall"
+   ],
+   "tokens": [
+    "wall"
+   ],
+   "min_mm": 0.8,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "End cap Bridge left",
+     "X plate"
+    ]
+   },
+   "stages_within": 26
+  },
+  {
+   "id": "ybeams~setter",
+   "a": "ybeams",
+   "b": "setter",
+   "fields": [
+    "plates",
+    "yplate",
+    "wall",
+    "xplate"
+   ],
+   "tokens": [
+    "plates",
+    "wall",
+    "xplate",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Y beam L",
+     "Tool setter bracket"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "ybeams~ydrive",
+   "a": "ybeams",
+   "b": "ydrive",
+   "fields": [
+    "plates",
+    "yplate",
+    "wall",
+    "build",
+    "deck"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "plates",
+    "wall",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Y beam L",
+     "Screw spine"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "ybeams~ysup",
+   "a": "ybeams",
+   "b": "ysup",
+   "fields": [
+    "plates",
+    "yplate",
+    "wall",
+    "build",
+    "deck",
+    "y"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "plates",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Y beam L",
+     "Y rail -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "ybeams~yplate",
+   "a": "ybeams",
+   "b": "yplate",
+   "fields": [
+    "plates",
+    "yplate",
+    "wall",
+    "build",
+    "yclass"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Y beam L",
+     "Y plate"
+    ]
+   },
+   "stages_within": 38
+  },
+  {
+   "id": "bridge~xdrive",
+   "a": "bridge",
+   "b": "xdrive",
+   "fields": [
+    "xplate",
+    "wall"
+   ],
+   "tokens": [
+    "wall",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Bridge",
+     "X BF"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "bridge~xstops",
+   "a": "bridge",
+   "b": "xstops",
+   "fields": [
+    "xplate",
+    "wall",
+    "plates",
+    "xclass"
+   ],
+   "tokens": [
+    "plates",
+    "wall",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Bridge",
+     "X stop L terminal rail screw"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "bridge~xsup",
+   "a": "bridge",
+   "b": "xsup",
+   "fields": [
+    "xplate",
+    "wall",
+    "build",
+    "plates",
+    "x"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "wall",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Bridge",
+     "X rail -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "bridge~xplate",
+   "a": "bridge",
+   "b": "xplate",
+   "fields": [
+    "xplate",
+    "wall"
+   ],
+   "tokens": [
+    "wall",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Bridge",
+     "X plate"
+    ]
+   },
+   "stages_within": 26
+  },
+  {
+   "id": "setter~head",
+   "a": "setter",
+   "b": "head",
+   "fields": [
+    "plates",
+    "xplate",
+    "build"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Setter housing",
+     "Gauge tool"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "setter~bed",
+   "a": "setter",
+   "b": "bed",
+   "fields": [
+    "plates",
+    "xplate",
+    "build",
+    "bed",
+    "yclass",
+    "ybar",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "plates",
+    "xplate",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 9.434,
+   "nearest": {
+    "stage": "zbar12-P-SL-Y0-X1",
+    "bodies": [
+     "Tool setter bracket",
+     "Metal bearer -100"
+    ]
+   },
+   "stages_within": 55
+  },
+  {
+   "id": "setter~yplate",
+   "a": "setter",
+   "b": "yplate",
+   "fields": [
+    "plates",
+    "xplate",
+    "build",
+    "yclass"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "xplate",
+    "y"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Tool setter bracket",
+     "Y plate"
+    ]
+   },
+   "stages_within": 38
+  },
+  {
+   "id": "ydrive~head",
+   "a": "ydrive",
+   "b": "head",
+   "fields": [
+    "build",
+    "deck",
+    "yplate",
+    "wall",
+    "plates",
+    "xplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "plates",
+    "wall",
+    "xplate",
+    "yplate"
+   ],
+   "min_mm": 14.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Y machined nut pickup",
+     "Gauge tool"
+    ]
+   },
+   "stages_within": 91
+  },
+  {
+   "id": "ydrive~ysup",
+   "a": "ydrive",
+   "b": "ysup",
+   "fields": [
+    "build",
+    "deck",
+    "yplate",
+    "wall",
+    "y"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Y stop front holder M6",
+     "Y stop front sensor holder"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "ydrive~ybars",
+   "a": "ydrive",
+   "b": "ybars",
+   "fields": [
+    "build",
+    "deck",
+    "yplate",
+    "wall",
+    "bedlen"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "yplate"
+   ],
+   "min_mm": 4.0,
+   "nearest": {
+    "stage": "M-12-B-B-Z-DK-Y0-X0",
+    "bodies": [
+     "Y stop front LJ18 body envelope",
+     "Y block bar 150"
+    ]
+   },
+   "stages_within": 31
+  },
+  {
+   "id": "ydrive~bed",
+   "a": "ydrive",
+   "b": "bed",
+   "fields": [
+    "build",
+    "deck",
+    "yplate",
+    "wall",
+    "bed",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Y BF",
+     "Metal bearer -100"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "ydrive~bedtop",
+   "a": "ydrive",
+   "b": "bedtop",
+   "fields": [
+    "build",
+    "deck",
+    "yplate",
+    "wall",
+    "bed",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-S4-Y0-X0",
+    "bodies": [
+     "Y machined nut pickup",
+     "Steel bed lower sheet"
+    ]
+   },
+   "stages_within": 35
+  },
+  {
+   "id": "ydrive~yplate",
+   "a": "ydrive",
+   "b": "yplate",
+   "fields": [
+    "build",
+    "deck",
+    "yplate",
+    "wall",
+    "yclass"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "wall",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Screw spine",
+     "Y plate"
+    ]
+   },
+   "stages_within": 38
+  },
+  {
+   "id": "xdrive~xstops",
+   "a": "xdrive",
+   "b": "xstops",
+   "fields": [
+    "xplate",
+    "plates",
+    "xclass"
+   ],
+   "tokens": [
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 7.5,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "X SYK MBA12-C",
+     "X stop R sensor bracket"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xdrive~head",
+   "a": "xdrive",
+   "b": "head",
+   "fields": [
+    "xplate",
+    "build",
+    "plates"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "X nut housing",
+     "X DSG pickup M5 8 -20"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xdrive~saddle",
+   "a": "xdrive",
+   "b": "saddle",
+   "fields": [
+    "xplate",
+    "build",
+    "plates",
+    "xbar"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "X ballnut flange",
+     "Metal X saddle"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xdrive~xsup",
+   "a": "xdrive",
+   "b": "xsup",
+   "fields": [
+    "xplate",
+    "build",
+    "plates",
+    "x"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 3.0,
+   "nearest": {
+    "stage": "metal",
+    "bodies": [
+     "X BF",
+     "X land -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xdrive~zsup",
+   "a": "xdrive",
+   "b": "zsup",
+   "fields": [
+    "xplate",
+    "build",
+    "plates",
+    "z"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "xplate",
+    "z"
+   ],
+   "min_mm": 16.401,
+   "nearest": {
+    "stage": "metal12",
+    "bodies": [
+     "X nut housing",
+     "Z land 1"
+    ]
+   },
+   "stages_within": 50
+  },
+  {
+   "id": "xdrive~xplate",
+   "a": "xdrive",
+   "b": "xplate",
+   "fields": [
+    "xplate"
+   ],
+   "tokens": [
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "X BF",
+     "X plate"
+    ]
+   },
+   "stages_within": 26
+  },
+  {
+   "id": "xstops~head",
+   "a": "xstops",
+   "b": "head",
+   "fields": [
+    "plates",
+    "xclass",
+    "xplate",
+    "build"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "X stop L cable boot",
+     "Chain moving knee"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xstops~saddle",
+   "a": "xstops",
+   "b": "saddle",
+   "fields": [
+    "plates",
+    "xclass",
+    "xplate",
+    "build",
+    "xbar"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 2.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "X stop R sensor bracket",
+     "Metal X saddle"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xstops~xsup",
+   "a": "xstops",
+   "b": "xsup",
+   "fields": [
+    "plates",
+    "xclass",
+    "xplate",
+    "build",
+    "x"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "X stop L sensor bracket",
+     "X rail 1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xstops~zsup",
+   "a": "xstops",
+   "b": "zsup",
+   "fields": [
+    "plates",
+    "xclass",
+    "xplate",
+    "build",
+    "z"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate",
+    "z"
+   ],
+   "min_mm": 9.978,
+   "nearest": {
+    "stage": "P-24-A-A-A-DK-Y0-X0-W4",
+    "bodies": [
+     "X stop R sensor bracket",
+     "Z guide back bush 1 3"
+    ]
+   },
+   "stages_within": 80
+  },
+  {
+   "id": "xstops~xplate",
+   "a": "xstops",
+   "b": "xplate",
+   "fields": [
+    "plates",
+    "xclass",
+    "xplate"
+   ],
+   "tokens": [
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "X stop L terminal rail screw",
+     "X plate"
+    ]
+   },
+   "stages_within": 26
+  },
+  {
+   "id": "head~saddle",
+   "a": "head",
+   "b": "saddle",
+   "fields": [
+    "build",
+    "plates",
+    "xplate",
+    "xbar"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Chain moving knee",
+     "Metal X saddle"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "head~splate",
+   "a": "head",
+   "b": "splate",
+   "fields": [
+    "build",
+    "plates",
+    "xplate",
+    "zbar"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "xplate",
+    "z"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Z SYK MBA12-C",
+     "Spindle plate"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "head~xsup",
+   "a": "head",
+   "b": "xsup",
+   "fields": [
+    "build",
+    "plates",
+    "xplate",
+    "x"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.8,
+   "nearest": {
+    "stage": "P-24-B-A-A-DK-Y0-X0",
+    "bodies": [
+     "Z BF foot -23 0 square nut",
+     "X block bar 1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "head~zsup",
+   "a": "head",
+   "b": "zsup",
+   "fields": [
+    "build",
+    "plates",
+    "xplate",
+    "z"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "xplate",
+    "z"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Z limit lower LJ18 sensor",
+     "Z limit lower printed carriage sensor holder"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "head~bed",
+   "a": "head",
+   "b": "bed",
+   "fields": [
+    "build",
+    "plates",
+    "xplate",
+    "bed",
+    "yclass",
+    "ybar",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "plates",
+    "xplate",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Gauge tool",
+     "Y M6 anchor -112 -60 pack"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "head~bedtop",
+   "a": "head",
+   "b": "bedtop",
+   "fields": [
+    "build",
+    "plates",
+    "xplate",
+    "bed",
+    "yplate",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "plates",
+    "xplate",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-S4-Y0-X0",
+    "bodies": [
+     "Gauge tool",
+     "Sacrificial board"
+    ]
+   },
+   "stages_within": 35
+  },
+  {
+   "id": "saddle~xsup",
+   "a": "saddle",
+   "b": "xsup",
+   "fields": [
+    "build",
+    "plates",
+    "xbar",
+    "x"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Metal X saddle",
+     "X block spacer -58 -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "saddle~zsup",
+   "a": "saddle",
+   "b": "zsup",
+   "fields": [
+    "build",
+    "plates",
+    "xbar",
+    "z"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "z"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Metal X saddle",
+     "Z rail -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "splate~zsup",
+   "a": "splate",
+   "b": "zsup",
+   "fields": [
+    "build",
+    "plates",
+    "zbar",
+    "z"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "z"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Spindle plate",
+     "Z block bar -55"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xsup~zsup",
+   "a": "xsup",
+   "b": "zsup",
+   "fields": [
+    "build",
+    "plates",
+    "x",
+    "z"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "z"
+   ],
+   "min_mm": 1.768,
+   "nearest": {
+    "stage": "P-24-B-B-S-SL-Y1-X1",
+    "bodies": [
+     "X bar screw -1 -20",
+     "Z land -1"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "xsup~xplate",
+   "a": "xsup",
+   "b": "xplate",
+   "fields": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "tokens": [
+    "build",
+    "plates",
+    "x",
+    "xplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "X guide bush -1 0",
+     "X plate"
+    ]
+   },
+   "stages_within": 26
+  },
+  {
+   "id": "ysup~ybars",
+   "a": "ysup",
+   "b": "ybars",
+   "fields": [
+    "build",
+    "deck",
+    "y",
+    "bedlen"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "y"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-B-B-Z-DK-Y0-X0",
+    "bodies": [
+     "Y block -150 -1",
+     "Y block bar -150"
+    ]
+   },
+   "stages_within": 31
+  },
+  {
+   "id": "ysup~bed",
+   "a": "ysup",
+   "b": "bed",
+   "fields": [
+    "build",
+    "deck",
+    "y",
+    "bed",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "y"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "zbar12",
+    "bodies": [
+     "Y block spacer -150 -1",
+     "Y table guide -166 -118 steel spacer"
+    ]
+   },
+   "stages_within": 98
+  },
+  {
+   "id": "ysup~bedtop",
+   "a": "ysup",
+   "b": "bedtop",
+   "fields": [
+    "build",
+    "deck",
+    "y",
+    "bed",
+    "yplate",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 16.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-S4-Y0-X0",
+    "bodies": [
+     "Y block -150 -1",
+     "Steel bed lower sheet"
+    ]
+   },
+   "stages_within": 21
+  },
+  {
+   "id": "ysup~yplate",
+   "a": "ysup",
+   "b": "yplate",
+   "fields": [
+    "build",
+    "deck",
+    "y",
+    "yclass",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-DK-Y1-X1",
+    "bodies": [
+     "Y guide bush -1 0",
+     "Y plate"
+    ]
+   },
+   "stages_within": 38
+  },
+  {
+   "id": "ybars~bed",
+   "a": "ybars",
+   "b": "bed",
+   "fields": [
+    "bedlen",
+    "build",
+    "bed",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "y"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-B-B-Z-DK-Y0-X0",
+    "bodies": [
+     "Y block bar -150",
+     "Y table guide -166 -118 steel spacer"
+    ]
+   },
+   "stages_within": 31
+  },
+  {
+   "id": "ybars~bedtop",
+   "a": "ybars",
+   "b": "bedtop",
+   "fields": [
+    "bedlen",
+    "bed",
+    "yplate",
+    "yclass",
+    "ybar"
+   ],
+   "tokens": [
+    "bed",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 16.0,
+   "nearest": {
+    "stage": "M-12-B-B-Z-SC-Y1-X1",
+    "bodies": [
+     "Y block bar -150",
+     "Steel bed lower sheet"
+    ]
+   },
+   "stages_within": 14
+  },
+  {
+   "id": "bed~bedtop",
+   "a": "bed",
+   "b": "bedtop",
+   "fields": [
+    "build",
+    "bed",
+    "yclass",
+    "ybar",
+    "yplate"
+   ],
+   "tokens": [
+    "bed",
+    "build",
+    "y",
+    "yplate"
+   ],
+   "min_mm": 0.0,
+   "nearest": {
+    "stage": "M-12-A-A-A-S4-Y0-X0",
+    "bodies": [
+     "Y table ballnut -16 -7.5 steel spacer",
+     "Steel bed lower sheet"
+    ]
+   },
+   "stages_within": 35
+  }
+ ]
+}

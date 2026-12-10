@@ -1306,96 +1306,96 @@
  "c1x": {
   "num": "9",
   "name": "Config 1, X plate",
-  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap.",
+  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap.",
   "table_ends": [
    -238.0,
    242.0
   ],
   "table_y": {
-   "front": 214.0,
-   "rear": -166.0
+   "front": 208.0,
+   "rear": -172.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    3.683,
-    3.636,
-    5.32
+    3.616,
+    3.665,
+    5.3
    ],
-   "(-224.0, -166.0, 50.0)": [
+   "(-224.0, -172.0, 50.0)": [
     1.337,
-    1.605,
-    1.971
+    1.602,
+    1.964
    ],
    "(-224.0, 0.0, 50.0)": [
-    1.799,
-    2.694,
-    3.319
+    1.797,
+    2.698,
+    3.296
    ],
-   "(-224.0, 214.0, 50.0)": [
-    1.339,
+   "(-224.0, 208.0, 50.0)": [
+    1.338,
     1.64,
-    1.961
+    1.955
    ],
-   "(0.0, -166.0, 50.0)": [
-    2.442,
-    1.763,
-    2.471
+   "(0.0, -172.0, 50.0)": [
+    2.441,
+    1.759,
+    2.46
    ],
    "(0.0, 0.0, 50.0)": [
-    3.194,
-    2.795,
-    4.604
+    3.159,
+    2.807,
+    4.579
    ],
-   "(0.0, 214.0, 50.0)": [
-    2.456,
+   "(0.0, 208.0, 50.0)": [
+    2.453,
     1.804,
-    2.453
+    2.444
    ],
-   "(224.0, -166.0, 50.0)": [
+   "(224.0, -172.0, 50.0)": [
     1.364,
-    1.604,
-    1.969
+    1.601,
+    1.962
    ],
    "(224.0, 0.0, 50.0)": [
-    1.847,
-    2.691,
-    3.313
+    1.845,
+    2.696,
+    3.291
    ],
-   "(224.0, 214.0, 50.0)": [
+   "(224.0, 208.0, 50.0)": [
     1.365,
     1.639,
-    1.959
+    1.953
    ]
   },
   "centre": [
-   3.683,
-   3.636,
-   5.32
+   3.616,
+   3.665,
+   5.3
   ],
   "between": [
-   1.799,
-   2.691,
-   3.313
+   1.797,
+   2.696,
+   3.291
   ],
   "end": [
    1.337,
-   1.604,
-   1.959
+   1.601,
+   1.953
   ],
   "weakest": {
    "X": [
     -224.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Y": [
     224.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Z": [
     224.0,
-    214.0,
+    208.0,
     50.0
    ]
   },
@@ -1406,159 +1406,159 @@
     "Y blocks": 9.2,
     "X drive": 5.0,
     "Y beam wall under Y rails": 4.0,
+    "X blocks": 2.6,
     "Clamp grip": 2.6,
-    "Z blocks": 2.6,
-    "X blocks": 2.5
+    "Z blocks": 2.5
    },
    "Y": {
     "Slats or deck": 23.0,
     "Y drive": 4.7,
-    "Z rails and lands": 3.9,
+    "Z rails and lands": 4.0,
     "Y blocks": 3.9,
     "Z blocks": 3.7,
     "Bearers": 3.6,
-    "Saddle": 3.2,
+    "Saddle": 3.3,
     "Clamp grip": 2.6
    },
    "Z": {
     "Slats or deck": 12.6,
     "Y beam wall under Y rails": 7.9,
-    "Y blocks": 5.4,
+    "Y blocks": 5.3,
     "Bearers": 3.8,
     "Z drive": 3.0,
-    "Y rails and lands": 3.0,
     "Z rails and lands": 3.0,
+    "Y rails and lands": 3.0,
     "Saddle": 2.5
    }
   },
   "table_kg": 12.6,
   "modes": [
    {
-    "hz": 94.3,
+    "hz": 94.0,
     "main": "Z slide",
     "tool": "Z"
    },
    {
-    "hz": 137.1,
+    "hz": 136.8,
     "main": "Z slide",
     "tool": "X"
    },
    {
-    "hz": 153.9,
+    "hz": 153.5,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 172.3,
+    "hz": 172.5,
     "main": "table",
     "tool": "Y"
    },
    {
-    "hz": 216.1,
+    "hz": 208.7,
     "main": "saddle",
     "tool": "X"
    },
    {
-    "hz": 248.2,
+    "hz": 246.1,
     "main": "Z slide",
     "tool": "Z"
    }
   ],
-  "stand_hz": 20.2
+  "stand_hz": 20.1
  },
  "c1bedx": {
   "num": "10",
   "name": "Config 1, steel bed and X plate",
-  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), on the block pads. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall.",
+  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), on the block pads. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it.",
   "table_ends": [
    -223.0,
    227.0
   ],
   "table_y": {
-   "front": 199.0,
-   "rear": -151.0
+   "front": 193.0,
+   "rear": -157.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    3.991,
-    3.787,
-    5.664
+    3.929,
+    3.808,
+    5.629
    ],
-   "(-224.0, -151.0, 50.0)": [
-    2.564,
-    2.456,
-    2.925
+   "(-224.0, -157.0, 50.0)": [
+    2.563,
+    2.449,
+    2.909
    ],
    "(-224.0, 0.0, 50.0)": [
-    3.026,
-    2.927,
-    3.944
+    3.032,
+    2.947,
+    3.924
    ],
-   "(-224.0, 199.0, 50.0)": [
-    2.572,
-    2.546,
-    2.918
+   "(-224.0, 193.0, 50.0)": [
+    2.571,
+    2.544,
+    2.905
    ],
-   "(0.0, -151.0, 50.0)": [
-    3.394,
-    2.687,
-    3.919
+   "(0.0, -157.0, 50.0)": [
+    3.39,
+    2.68,
+    3.891
    ],
    "(0.0, 0.0, 50.0)": [
-    3.872,
+    3.87,
     2.987,
-    4.859
+    4.822
    ],
-   "(0.0, 199.0, 50.0)": [
-    3.415,
-    2.79,
-    3.889
+   "(0.0, 193.0, 50.0)": [
+    3.41,
+    2.789,
+    3.868
    ],
-   "(224.0, -151.0, 50.0)": [
-    2.663,
-    2.453,
-    2.92
+   "(224.0, -157.0, 50.0)": [
+    2.664,
+    2.447,
+    2.905
    ],
    "(224.0, 0.0, 50.0)": [
-    3.165,
-    2.923,
-    3.935
+    3.173,
+    2.944,
+    3.917
    ],
-   "(224.0, 199.0, 50.0)": [
+   "(224.0, 193.0, 50.0)": [
     2.672,
-    2.543,
-    2.914
+    2.542,
+    2.902
    ]
   },
   "centre": [
-   3.991,
-   3.787,
-   5.664
+   3.929,
+   3.808,
+   5.629
   ],
   "between": [
-   3.026,
-   2.923,
-   3.935
+   3.032,
+   2.944,
+   3.917
   ],
   "end": [
-   2.564,
-   2.453,
-   2.914
+   2.563,
+   2.447,
+   2.902
   ],
   "weakest": {
    "X": [
     -224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Y": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Z": [
     224.0,
-    199.0,
+    193.0,
     50.0
    ]
   },
@@ -1566,9 +1566,9 @@
    "X": {
     "Bed": 9.8,
     "X drive": 5.0,
+    "X blocks": 2.6,
     "Clamp grip": 2.6,
-    "Z blocks": 2.6,
-    "X blocks": 2.5,
+    "Z blocks": 2.5,
     "Y beam wall under Y rails": 2.5,
     "Saddle": 2.4,
     "Y blocks": 2.0
@@ -1576,12 +1576,12 @@
    "Y": {
     "Bed": 5.1,
     "Y drive": 4.7,
-    "Z rails and lands": 3.9,
+    "Z rails and lands": 4.0,
     "Z blocks": 3.7,
-    "Saddle": 3.2,
+    "Saddle": 3.3,
     "Bed bars": 3.1,
     "Clamp grip": 2.6,
-    "Y beam wall under Y rails": 1.9
+    "Y beam wall under Y rails": 2.0
    },
    "Z": {
     "Y beam wall under Y rails": 7.0,
@@ -1589,7 +1589,7 @@
     "Z drive": 3.0,
     "Z rails and lands": 3.0,
     "Saddle": 2.5,
-    "Columns": 2.2,
+    "Columns": 2.3,
     "Y rails and lands": 2.2,
     "Bridge wall under X rails": 2.0
    }
@@ -1597,12 +1597,12 @@
   "table_kg": 22.0,
   "modes": [
    {
-    "hz": 94.3,
+    "hz": 94.0,
     "main": "Z slide",
     "tool": "Z"
    },
    {
-    "hz": 137.1,
+    "hz": 136.8,
     "main": "Z slide",
     "tool": "X"
    },
@@ -1612,12 +1612,12 @@
     "tool": "Y"
    },
    {
-    "hz": 154.5,
+    "hz": 154.1,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 216.1,
+    "hz": 208.7,
     "main": "saddle",
     "tool": "X"
    },
@@ -1632,96 +1632,96 @@
  "c1platex": {
   "num": "11",
   "name": "Config 1, Y plate and X plate",
-  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap.",
+  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap.",
   "table_ends": [
    -238.0,
    242.0
   ],
   "table_y": {
-   "front": 214.0,
-   "rear": -166.0
+   "front": 208.0,
+   "rear": -172.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    3.839,
-    3.85,
-    5.585
+    3.768,
+    3.881,
+    5.56
    ],
-   "(-224.0, -166.0, 50.0)": [
+   "(-224.0, -172.0, 50.0)": [
     1.45,
-    1.742,
-    2.211
+    1.739,
+    2.203
    ],
    "(-224.0, 0.0, 50.0)": [
-    1.955,
-    2.909,
-    3.631
+    1.952,
+    2.913,
+    3.6
    ],
-   "(-224.0, 214.0, 50.0)": [
+   "(-224.0, 208.0, 50.0)": [
     1.455,
-    1.788,
-    2.211
+    1.786,
+    2.201
    ],
-   "(0.0, -166.0, 50.0)": [
-    2.648,
-    1.916,
-    2.64
+   "(0.0, -172.0, 50.0)": [
+    2.646,
+    1.913,
+    2.628
    ],
    "(0.0, 0.0, 50.0)": [
-    3.415,
-    2.999,
-    4.801
+    3.376,
+    3.011,
+    4.772
    ],
-   "(0.0, 214.0, 50.0)": [
-    2.66,
-    1.969,
-    2.632
+   "(0.0, 208.0, 50.0)": [
+    2.657,
+    1.967,
+    2.62
    ],
-   "(224.0, -166.0, 50.0)": [
+   "(224.0, -172.0, 50.0)": [
     1.481,
-    1.741,
-    2.208
+    1.738,
+    2.2
    ],
    "(224.0, 0.0, 50.0)": [
-    2.012,
-    2.905,
-    3.624
+    2.01,
+    2.91,
+    3.594
    ],
-   "(224.0, 214.0, 50.0)": [
-    1.486,
-    1.786,
-    2.208
+   "(224.0, 208.0, 50.0)": [
+    1.487,
+    1.785,
+    2.199
    ]
   },
   "centre": [
-   3.839,
-   3.85,
-   5.585
+   3.768,
+   3.881,
+   5.56
   ],
   "between": [
-   1.955,
-   2.905,
-   3.624
+   1.952,
+   2.91,
+   3.594
   ],
   "end": [
    1.45,
-   1.741,
-   2.208
+   1.738,
+   2.199
   ],
   "weakest": {
    "X": [
     -224.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Y": [
     224.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Z": [
     224.0,
-    -166.0,
+    208.0,
     50.0
    ]
   },
@@ -1731,160 +1731,160 @@
     "Slats or deck": 15.0,
     "Y blocks": 9.5,
     "X drive": 5.0,
-    "Y beam wall under Y rails": 3.0,
+    "Y beam wall under Y rails": 2.9,
+    "X blocks": 2.6,
     "Clamp grip": 2.6,
-    "Z blocks": 2.6,
-    "X blocks": 2.5
+    "Z blocks": 2.5
    },
    "Y": {
     "Slats or deck": 20.9,
     "Y drive": 4.7,
-    "Z rails and lands": 3.9,
+    "Z rails and lands": 4.0,
     "Y blocks": 3.8,
     "Z blocks": 3.7,
-    "Saddle": 3.2,
+    "Saddle": 3.3,
     "Bearers": 3.1,
     "Clamp grip": 2.6
    },
    "Z": {
     "Slats or deck": 12.5,
     "Y blocks": 5.2,
-    "Y beam wall under Y rails": 4.0,
+    "Y beam wall under Y rails": 4.2,
     "Bearers": 3.5,
     "Z drive": 3.0,
     "Z rails and lands": 3.0,
     "Saddle": 2.5,
-    "Columns": 2.2
+    "Columns": 2.3
    }
   },
   "table_kg": 12.6,
   "modes": [
    {
-    "hz": 94.7,
+    "hz": 94.4,
     "main": "Z slide",
     "tool": "Z"
    },
    {
-    "hz": 137.3,
+    "hz": 137.0,
     "main": "Z slide",
     "tool": "X"
    },
    {
-    "hz": 155.3,
+    "hz": 154.8,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 182.1,
+    "hz": 182.3,
     "main": "table",
     "tool": "Y"
    },
    {
-    "hz": 216.4,
+    "hz": 208.9,
     "main": "saddle",
     "tool": "X"
    },
    {
-    "hz": 248.4,
+    "hz": 246.3,
     "main": "Z slide",
     "tool": "Z"
    }
   ],
-  "stand_hz": 19.8
+  "stand_hz": 19.7
  },
  "c1all": {
   "num": "12",
   "name": "Config 1, steel bed, Y plate and X plate",
-  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), on the block pads. Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall.",
+  "comment": "Config 1, as chosen: 12 mm plates; X and Y rails on the tubes with a steel pad under each block; Z bars bonded and screwed to the spindle plate; grout in the bridge and both columns (59 kg). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), on the block pads. Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it.",
   "table_ends": [
    -223.0,
    227.0
   ],
   "table_y": {
-   "front": 199.0,
-   "rear": -151.0
+   "front": 193.0,
+   "rear": -157.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    4.125,
-    4.001,
-    5.965
+    4.06,
+    4.025,
+    5.923
    ],
-   "(-224.0, -151.0, 50.0)": [
-    2.738,
-    2.638,
-    3.395
+   "(-224.0, -157.0, 50.0)": [
+    2.737,
+    2.63,
+    3.375
    ],
    "(-224.0, 0.0, 50.0)": [
-    3.217,
-    3.147,
-    4.387
+    3.222,
+    3.17,
+    4.359
    ],
-   "(-224.0, 199.0, 50.0)": [
+   "(-224.0, 193.0, 50.0)": [
     2.748,
-    2.748,
-    3.403
+    2.743,
+    3.384
    ],
-   "(0.0, -151.0, 50.0)": [
-    3.667,
-    2.892,
-    4.313
+   "(0.0, -157.0, 50.0)": [
+    3.663,
+    2.885,
+    4.28
    ],
    "(0.0, 0.0, 50.0)": [
-    4.107,
+    4.104,
     3.204,
-    5.079
+    5.037
    ],
-   "(0.0, 199.0, 50.0)": [
-    3.684,
-    3.018,
-    4.3
+   "(0.0, 193.0, 50.0)": [
+    3.679,
+    3.014,
+    4.271
    ],
-   "(224.0, -151.0, 50.0)": [
+   "(224.0, -157.0, 50.0)": [
     2.852,
-    2.635,
-    3.389
+    2.628,
+    3.37
    ],
    "(224.0, 0.0, 50.0)": [
-    3.374,
-    3.143,
-    4.376
+    3.383,
+    3.166,
+    4.35
    ],
-   "(224.0, 199.0, 50.0)": [
-    2.863,
-    2.745,
-    3.396
+   "(224.0, 193.0, 50.0)": [
+    2.864,
+    2.741,
+    3.379
    ]
   },
   "centre": [
-   4.125,
-   4.001,
-   5.965
+   4.06,
+   4.025,
+   5.923
   ],
   "between": [
-   3.217,
-   3.143,
-   4.376
+   3.222,
+   3.166,
+   4.35
   ],
   "end": [
-   2.738,
-   2.635,
-   3.389
+   2.737,
+   2.628,
+   3.37
   ],
   "weakest": {
    "X": [
     -224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Y": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Z": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ]
   },
@@ -1892,9 +1892,9 @@
    "X": {
     "Bed": 9.0,
     "X drive": 5.0,
+    "X blocks": 2.6,
     "Clamp grip": 2.6,
-    "Z blocks": 2.6,
-    "X blocks": 2.5,
+    "Z blocks": 2.5,
     "Saddle": 2.4,
     "Y blocks": 1.9,
     "Y beam wall under Y rails": 1.7
@@ -1902,9 +1902,9 @@
    "Y": {
     "Bed": 4.7,
     "Y drive": 4.7,
-    "Z rails and lands": 3.9,
+    "Z rails and lands": 4.0,
     "Z blocks": 3.7,
-    "Saddle": 3.2,
+    "Saddle": 3.3,
     "Bed bars": 2.8,
     "Clamp grip": 2.6,
     "X blocks": 1.8
@@ -1915,7 +1915,7 @@
     "Z drive": 3.0,
     "Z rails and lands": 3.0,
     "Saddle": 2.5,
-    "Columns": 2.2,
+    "Columns": 2.3,
     "Bridge wall under X rails": 2.0,
     "Y blocks": 1.8
    }
@@ -1923,131 +1923,131 @@
   "table_kg": 22.0,
   "modes": [
    {
-    "hz": 94.7,
+    "hz": 94.4,
     "main": "Z slide",
     "tool": "Z"
    },
    {
-    "hz": 137.3,
+    "hz": 137.0,
     "main": "Z slide",
     "tool": "X"
    },
    {
-    "hz": 146.8,
+    "hz": 146.9,
     "main": "bed plate",
     "tool": "Y"
    },
    {
-    "hz": 156.1,
+    "hz": 155.6,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 216.4,
+    "hz": 208.9,
     "main": "saddle",
     "tool": "X"
    },
    {
-    "hz": 243.3,
+    "hz": 244.0,
     "main": "bed plate",
     "tool": "X"
    }
   ],
-  "stand_hz": 19.6
+  "stand_hz": 19.5
  },
  "c2x": {
   "num": "13",
   "name": "Config 2, X plate",
-  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 470 long). X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap, its bearers screwed to the Y bars.",
+  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 470 long). X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap, its bearers screwed to the Y bars.",
   "table_ends": [
    -238.0,
    242.0
   ],
   "table_y": {
-   "front": 214.0,
-   "rear": -166.0
+   "front": 208.0,
+   "rear": -172.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    3.867,
-    3.66,
-    5.346
+    3.791,
+    3.687,
+    5.325
    ],
-   "(-224.0, -166.0, 50.0)": [
-    1.465,
-    1.887,
-    2.179
+   "(-224.0, -172.0, 50.0)": [
+    1.464,
+    1.881,
+    2.17
    ],
    "(-224.0, 0.0, 50.0)": [
-    1.838,
-    2.763,
-    3.361
+    1.83,
+    2.76,
+    3.333
    ],
-   "(-224.0, 214.0, 50.0)": [
-    1.468,
-    1.924,
-    2.16
+   "(-224.0, 208.0, 50.0)": [
+    1.467,
+    1.925,
+    2.153
    ],
-   "(0.0, -166.0, 50.0)": [
-    2.512,
-    1.818,
-    2.53
+   "(0.0, -172.0, 50.0)": [
+    2.509,
+    1.814,
+    2.518
    ],
    "(0.0, 0.0, 50.0)": [
-    3.292,
-    2.821,
-    4.627
+    3.252,
+    2.83,
+    4.601
    ],
-   "(0.0, 214.0, 50.0)": [
-    2.528,
-    1.856,
-    2.506
+   "(0.0, 208.0, 50.0)": [
+    2.523,
+    1.857,
+    2.497
    ],
-   "(224.0, -166.0, 50.0)": [
-    1.497,
-    1.885,
-    2.177
+   "(224.0, -172.0, 50.0)": [
+    1.496,
+    1.88,
+    2.168
    ],
    "(224.0, 0.0, 50.0)": [
-    1.889,
-    2.76,
-    3.354
+    1.881,
+    2.758,
+    3.328
    ],
-   "(224.0, 214.0, 50.0)": [
+   "(224.0, 208.0, 50.0)": [
     1.5,
-    1.922,
-    2.157
+    1.924,
+    2.151
    ]
   },
   "centre": [
-   3.867,
-   3.66,
-   5.346
+   3.791,
+   3.687,
+   5.325
   ],
   "between": [
-   1.838,
-   2.76,
-   3.354
+   1.83,
+   2.758,
+   3.328
   ],
   "end": [
-   1.465,
-   1.818,
-   2.157
+   1.464,
+   1.814,
+   2.151
   ],
   "weakest": {
    "X": [
     -224.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Y": [
     0.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Z": [
     224.0,
-    214.0,
+    208.0,
     50.0
    ]
   },
@@ -2066,32 +2066,32 @@
     "Slats or deck": 17.1,
     "Bearers": 6.9,
     "Y drive": 4.7,
-    "Z rails and lands": 3.8,
+    "Z rails and lands": 3.9,
     "Z blocks": 3.6,
-    "Saddle": 3.1,
+    "Saddle": 3.2,
     "Clamp grip": 2.6,
     "X blocks": 1.8
    },
    "Z": {
     "Slats or deck": 9.1,
-    "Y beam wall under Y rails": 8.3,
+    "Y beam wall under Y rails": 8.2,
     "Y blocks": 3.7,
-    "Bearers": 3.1,
+    "Bearers": 3.0,
     "Z drive": 3.0,
-    "Z rails and lands": 2.9,
+    "Z rails and lands": 3.0,
     "Y rails and lands": 2.8,
-    "Saddle": 2.4
+    "Saddle": 2.5
    }
   },
   "table_kg": 17.8,
   "modes": [
    {
-    "hz": 94.1,
+    "hz": 93.7,
     "main": "Z slide",
     "tool": "Z"
    },
    {
-    "hz": 135.0,
+    "hz": 134.9,
     "main": "Z slide",
     "tool": "X"
    },
@@ -2101,116 +2101,116 @@
     "tool": "Y"
    },
    {
-    "hz": 154.2,
+    "hz": 153.8,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 221.3,
+    "hz": 217.5,
+    "main": "saddle",
+    "tool": "X"
+   },
+   {
+    "hz": 221.6,
     "main": "table",
     "tool": "Y"
-   },
-   {
-    "hz": 225.9,
-    "main": "frame",
-    "tool": "X"
    }
   ],
-  "stand_hz": 20.0
+  "stand_hz": 19.9
  },
  "c2bedx": {
   "num": "14",
   "name": "Config 2, steel bed and X plate",
-  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 440 long). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), standing on the Y bars. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall.",
+  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 440 long). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), standing on the Y bars. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it.",
   "table_ends": [
    -223.0,
    227.0
   ],
   "table_y": {
-   "front": 199.0,
-   "rear": -151.0
+   "front": 193.0,
+   "rear": -157.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    4.224,
-    3.822,
-    5.723
+    4.154,
+    3.841,
+    5.687
    ],
-   "(-224.0, -151.0, 50.0)": [
-    2.819,
-    2.765,
-    3.135
+   "(-224.0, -157.0, 50.0)": [
+    2.816,
+    2.755,
+    3.116
    ],
    "(-224.0, 0.0, 50.0)": [
     3.175,
-    2.992,
-    4.002
+    3.009,
+    3.98
    ],
-   "(-224.0, 199.0, 50.0)": [
-    2.837,
-    2.865,
-    3.13
+   "(-224.0, 193.0, 50.0)": [
+    2.834,
+    2.863,
+    3.115
    ],
-   "(0.0, -151.0, 50.0)": [
-    3.547,
-    2.859,
-    4.066
+   "(0.0, -157.0, 50.0)": [
+    3.539,
+    2.85,
+    4.035
    ],
    "(0.0, 0.0, 50.0)": [
-    4.049,
-    3.028,
-    4.907
+    4.044,
+    3.024,
+    4.869
    ],
-   "(0.0, 199.0, 50.0)": [
-    3.571,
-    2.961,
-    4.032
+   "(0.0, 193.0, 50.0)": [
+    3.563,
+    2.96,
+    4.008
    ],
-   "(224.0, -151.0, 50.0)": [
-    2.94,
-    2.762,
-    3.129
+   "(224.0, -157.0, 50.0)": [
+    2.938,
+    2.753,
+    3.112
    ],
    "(224.0, 0.0, 50.0)": [
-    3.329,
-    2.988,
-    3.993
+    3.332,
+    3.006,
+    3.973
    ],
-   "(224.0, 199.0, 50.0)": [
-    2.96,
-    2.862,
-    3.125
+   "(224.0, 193.0, 50.0)": [
+    2.958,
+    2.861,
+    3.111
    ]
   },
   "centre": [
-   4.224,
-   3.822,
-   5.723
+   4.154,
+   3.841,
+   5.687
   ],
   "between": [
    3.175,
-   2.988,
-   3.993
+   3.006,
+   3.973
   ],
   "end": [
-   2.819,
-   2.762,
-   3.125
+   2.816,
+   2.753,
+   3.111
   ],
   "weakest": {
    "X": [
     -224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Y": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Z": [
     224.0,
-    199.0,
+    193.0,
     50.0
    ]
   },
@@ -2221,15 +2221,15 @@
     "Clamp grip": 2.6,
     "Z blocks": 2.5,
     "Y beam wall under Y rails": 2.3,
-    "X blocks": 2.2,
-    "Saddle": 1.9,
+    "X blocks": 2.3,
+    "Saddle": 1.8,
     "Y blocks": 1.8
    },
    "Y": {
     "Y drive": 4.7,
-    "Z rails and lands": 3.8,
+    "Z rails and lands": 3.9,
     "Z blocks": 3.6,
-    "Saddle": 3.1,
+    "Saddle": 3.2,
     "Clamp grip": 2.6,
     "Bed": 2.5,
     "Y beam wall under Y rails": 2.0,
@@ -2238,18 +2238,18 @@
    "Z": {
     "Y beam wall under Y rails": 6.9,
     "Z drive": 3.0,
-    "Z rails and lands": 2.9,
-    "Saddle": 2.4,
+    "Z rails and lands": 3.0,
+    "Saddle": 2.5,
     "Bed": 2.4,
-    "Columns": 2.2,
-    "Bridge wall under X rails": 2.0,
-    "Y rails and lands": 2.0
+    "Columns": 2.3,
+    "Y rails and lands": 2.0,
+    "Bridge wall under X rails": 2.0
    }
   },
   "table_kg": 26.8,
   "modes": [
    {
-    "hz": 94.0,
+    "hz": 93.7,
     "main": "Z slide",
     "tool": "Z"
    },
@@ -2259,12 +2259,12 @@
     "tool": "Y"
    },
    {
-    "hz": 135.0,
+    "hz": 134.9,
     "main": "Z slide",
     "tool": "X"
    },
    {
-    "hz": 153.4,
+    "hz": 153.0,
     "main": "frame",
     "tool": "Y"
    },
@@ -2279,101 +2279,101 @@
     "tool": "Z"
    }
   ],
-  "stand_hz": 19.7
+  "stand_hz": 19.6
  },
  "c2platex": {
   "num": "15",
   "name": "Config 2, Y plate and X plate",
-  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 470 long). Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap, its bearers screwed to the Y bars.",
+  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 470 long). Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it. Table as drawn: three 18 mm aluminium slats (480 long) on three 50 x 16 aluminium bearers, 4 mm hardboard cap, its bearers screwed to the Y bars.",
   "table_ends": [
    -238.0,
    242.0
   ],
   "table_y": {
-   "front": 214.0,
-   "rear": -166.0
+   "front": 208.0,
+   "rear": -172.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    4.039,
-    3.876,
-    5.61
+    3.959,
+    3.905,
+    5.584
    ],
-   "(-224.0, -166.0, 50.0)": [
-    1.589,
-    2.044,
-    2.477
+   "(-224.0, -172.0, 50.0)": [
+    1.588,
+    2.039,
+    2.466
    ],
    "(-224.0, 0.0, 50.0)": [
-    1.999,
-    2.988,
-    3.676
+    1.99,
+    2.985,
+    3.639
    ],
-   "(-224.0, 214.0, 50.0)": [
-    1.596,
-    2.1,
-    2.472
+   "(-224.0, 208.0, 50.0)": [
+    1.595,
+    2.098,
+    2.461
    ],
-   "(0.0, -166.0, 50.0)": [
-    2.726,
-    1.975,
-    2.711
+   "(0.0, -172.0, 50.0)": [
+    2.722,
+    1.971,
+    2.698
    ],
    "(0.0, 0.0, 50.0)": [
-    3.526,
-    3.028,
-    4.824
+    3.482,
+    3.036,
+    4.794
    ],
-   "(0.0, 214.0, 50.0)": [
-    2.74,
-    2.029,
-    2.699
+   "(0.0, 208.0, 50.0)": [
+    2.735,
+    2.027,
+    2.687
    ],
-   "(224.0, -166.0, 50.0)": [
-    1.627,
-    2.042,
-    2.474
+   "(224.0, -172.0, 50.0)": [
+    1.626,
+    2.038,
+    2.464
    ],
    "(224.0, 0.0, 50.0)": [
-    2.059,
-    2.984,
-    3.669
+    2.051,
+    2.982,
+    3.633
    ],
-   "(224.0, 214.0, 50.0)": [
+   "(224.0, 208.0, 50.0)": [
     1.634,
-    2.098,
-    2.468
+    2.097,
+    2.458
    ]
   },
   "centre": [
-   4.039,
-   3.876,
-   5.61
+   3.959,
+   3.905,
+   5.584
   ],
   "between": [
-   1.999,
-   2.984,
-   3.669
+   1.99,
+   2.982,
+   3.633
   ],
   "end": [
-   1.589,
-   1.975,
-   2.468
+   1.588,
+   1.971,
+   2.458
   ],
   "weakest": {
    "X": [
     -224.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Y": [
     0.0,
-    -166.0,
+    -172.0,
     50.0
    ],
    "Z": [
     224.0,
-    214.0,
+    208.0,
     50.0
    ]
   },
@@ -2384,7 +2384,7 @@
     "Y blocks": 8.1,
     "X drive": 5.0,
     "Y bars": 2.8,
-    "Y beam wall under Y rails": 2.7,
+    "Y beam wall under Y rails": 2.6,
     "Clamp grip": 2.6,
     "Z blocks": 2.5
    },
@@ -2392,37 +2392,37 @@
     "Slats or deck": 15.4,
     "Bearers": 6.3,
     "Y drive": 4.7,
-    "Z rails and lands": 3.8,
+    "Z rails and lands": 3.9,
     "Z blocks": 3.6,
-    "Saddle": 3.1,
+    "Saddle": 3.2,
     "Clamp grip": 2.6,
     "X blocks": 1.8
    },
    "Z": {
     "Slats or deck": 9.0,
-    "Y beam wall under Y rails": 4.4,
+    "Y beam wall under Y rails": 4.3,
     "Y blocks": 3.6,
     "Z drive": 3.0,
-    "Z rails and lands": 2.9,
+    "Z rails and lands": 3.0,
     "Bearers": 2.7,
-    "Saddle": 2.4,
-    "Columns": 2.2
+    "Saddle": 2.5,
+    "Columns": 2.3
    }
   },
   "table_kg": 17.8,
   "modes": [
    {
-    "hz": 94.4,
+    "hz": 94.1,
     "main": "Z slide",
     "tool": "Z"
    },
    {
-    "hz": 135.2,
+    "hz": 135.1,
     "main": "Z slide",
     "tool": "X"
    },
    {
-    "hz": 153.2,
+    "hz": 152.9,
     "main": "frame",
     "tool": "Z"
    },
@@ -2432,111 +2432,111 @@
     "tool": "Y"
    },
    {
-    "hz": 226.4,
-    "main": "frame",
+    "hz": 217.9,
+    "main": "saddle",
     "tool": "X"
    },
    {
-    "hz": 248.0,
-    "main": "table",
-    "tool": "X"
+    "hz": 247.9,
+    "main": "Z slide",
+    "tool": "Z"
    }
   ],
-  "stand_hz": 19.6
+  "stand_hz": 19.5
  },
  "c2all": {
   "num": "16",
   "name": "Config 2, steel bed, Y plate and X plate",
-  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 440 long). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), standing on the Y bars. Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall.",
+  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 440 long). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), standing on the Y bars. Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it.",
   "table_ends": [
    -223.0,
    227.0
   ],
   "table_y": {
-   "front": 199.0,
-   "rear": -151.0
+   "front": 193.0,
+   "rear": -157.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    4.373,
-    4.038,
-    6.028
+    4.297,
+    4.059,
+    5.986
    ],
-   "(-224.0, -151.0, 50.0)": [
-    3.005,
-    2.97,
-    3.667
+   "(-224.0, -157.0, 50.0)": [
+    3.002,
+    2.96,
+    3.642
    ],
    "(-224.0, 0.0, 50.0)": [
-    3.378,
-    3.217,
-    4.456
+    3.379,
+    3.236,
+    4.425
    ],
-   "(-224.0, 199.0, 50.0)": [
-    3.024,
-    3.098,
-    3.679
+   "(-224.0, 193.0, 50.0)": [
+    3.021,
+    3.091,
+    3.656
    ],
-   "(0.0, -151.0, 50.0)": [
-    3.839,
-    3.075,
-    4.497
+   "(0.0, -157.0, 50.0)": [
+    3.831,
+    3.065,
+    4.46
    ],
    "(0.0, 0.0, 50.0)": [
-    4.303,
-    3.248,
-    5.13
+    4.296,
+    3.244,
+    5.086
    ],
-   "(0.0, 199.0, 50.0)": [
-    3.859,
-    3.203,
-    4.481
+   "(0.0, 193.0, 50.0)": [
+    3.85,
+    3.198,
+    4.449
    ],
-   "(224.0, -151.0, 50.0)": [
-    3.143,
-    2.966,
-    3.659
+   "(224.0, -157.0, 50.0)": [
+    3.141,
+    2.957,
+    3.636
    ],
    "(224.0, 0.0, 50.0)": [
-    3.554,
-    3.213,
-    4.445
+    3.556,
+    3.233,
+    4.417
    ],
-   "(224.0, 199.0, 50.0)": [
-    3.164,
-    3.094,
-    3.671
+   "(224.0, 193.0, 50.0)": [
+    3.163,
+    3.088,
+    3.65
    ]
   },
   "centre": [
-   4.373,
-   4.038,
-   6.028
+   4.297,
+   4.059,
+   5.986
   ],
   "between": [
-   3.378,
-   3.213,
-   4.445
+   3.379,
+   3.233,
+   4.417
   ],
   "end": [
-   3.005,
-   2.966,
-   3.659
+   3.002,
+   2.957,
+   3.636
   ],
   "weakest": {
    "X": [
     -224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Y": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Z": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ]
   },
@@ -2546,16 +2546,16 @@
     "X drive": 5.0,
     "Clamp grip": 2.6,
     "Z blocks": 2.5,
-    "X blocks": 2.2,
-    "Saddle": 1.9,
+    "X blocks": 2.3,
+    "Saddle": 1.8,
     "Y blocks": 1.7,
     "Y beam wall under Y rails": 1.5
    },
    "Y": {
     "Y drive": 4.7,
-    "Z rails and lands": 3.8,
+    "Z rails and lands": 3.9,
     "Z blocks": 3.6,
-    "Saddle": 3.1,
+    "Saddle": 3.2,
     "Clamp grip": 2.6,
     "Bed": 2.3,
     "X blocks": 1.8,
@@ -2564,18 +2564,18 @@
    "Z": {
     "Y beam wall under Y rails": 3.6,
     "Z drive": 3.0,
-    "Z rails and lands": 2.9,
-    "Saddle": 2.4,
-    "Columns": 2.2,
+    "Z rails and lands": 3.0,
+    "Saddle": 2.5,
+    "Columns": 2.3,
     "Bridge wall under X rails": 2.0,
     "Bed": 1.9,
-    "X blocks": 1.7
+    "X blocks": 1.6
    }
   },
   "table_kg": 26.8,
   "modes": [
    {
-    "hz": 94.4,
+    "hz": 94.1,
     "main": "Z slide",
     "tool": "Z"
    },
@@ -2585,22 +2585,22 @@
     "tool": "Y"
    },
    {
-    "hz": 135.3,
+    "hz": 135.2,
     "main": "Z slide",
     "tool": "X"
    },
    {
-    "hz": 154.7,
+    "hz": 154.3,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 226.4,
-    "main": "frame",
+    "hz": 217.9,
+    "main": "saddle",
     "tool": "X"
    },
    {
-    "hz": 245.8,
+    "hz": 246.1,
     "main": "bed bar",
     "tool": "X"
    }
@@ -3425,96 +3425,96 @@
  "c2allw4": {
   "num": "16-4",
   "name": "Config 2, steel bed, Y plate and X plate, on 4 mm RHS",
-  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 440 long). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), standing on the Y bars. Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 150 x 900 x 6 steel plate screwed to the bridge front wall under both X rails, centred on them (X -570 to 330, the rails overhang it 50 mm at each end); the head moves 6 mm forward, not modelled; the X screw supports stay on the wall. Every frame tube 150 x 100 x 4 RHS instead of x 5.",
+  "comment": "Config 2: config 1 with one 158 x 44 x 16 steel bar across both X blocks of each X rail on the saddle and one 44 x 16 steel bar under both Y blocks of each Y rail, the length of the bed less 5 mm at each end, all bonded and screwed in place of the block pads, as the Z bars are (Y bars 440 long). Steel bed: the slats, bearers and hardboard replaced by two 6 mm sheets bonded and screwed into one 440 x 450 plate faced to 11 mm, on two 440 x 44 x 16 steel bars along Y, one over each rail's blocks (5 mm short of each end of the bed), standing on the Y bars. Y plate: one 450 x 900 x 6 steel sheet screwed over the three Y tubes from their front end (Y -424 to 476); the Y rails, screw supports, motor bracket and table stand on it, 6 mm higher; the Y motor overhangs its back end. X plate: one 1040 x 150 x 6 steel plate over the bridge's whole front wall (X -632 to 408; two pieces, 900 + 140, butted at X 268 and screwed to the wall, modelled as one), the X rails, BF12 and MBA12-C straight on it; the head and the X drive move 6 mm forward on it. Every frame tube 150 x 100 x 4 RHS instead of x 5.",
   "table_ends": [
    -223.0,
    227.0
   ],
   "table_y": {
-   "front": 199.0,
-   "rear": -151.0
+   "front": 193.0,
+   "rear": -157.0
   },
   "poses": {
    "(0.0, 0.0, 0.0)": [
-    4.215,
-    3.81,
-    5.5
+    4.147,
+    3.843,
+    5.467
    ],
-   "(-224.0, -151.0, 50.0)": [
-    2.906,
-    2.858,
-    3.334
+   "(-224.0, -157.0, 50.0)": [
+    2.909,
+    2.851,
+    3.314
    ],
    "(-224.0, 0.0, 50.0)": [
-    3.265,
-    3.092,
-    4.052
+    3.273,
+    3.113,
+    4.027
    ],
-   "(-224.0, 199.0, 50.0)": [
-    2.928,
-    2.968,
-    3.344
-   ],
-   "(0.0, -151.0, 50.0)": [
-    3.666,
+   "(-224.0, 193.0, 50.0)": [
+    2.931,
     2.967,
-    4.139
+    3.326
+   ],
+   "(0.0, -157.0, 50.0)": [
+    3.667,
+    2.961,
+    4.108
    ],
    "(0.0, 0.0, 50.0)": [
-    4.119,
-    3.134,
-    4.74
+    4.124,
+    3.133,
+    4.704
    ],
-   "(0.0, 199.0, 50.0)": [
-    3.69,
-    3.078,
-    4.118
+   "(0.0, 193.0, 50.0)": [
+    3.691,
+    3.079,
+    4.092
    ],
-   "(224.0, -151.0, 50.0)": [
-    3.026,
-    2.852,
-    3.322
+   "(224.0, -157.0, 50.0)": [
+    3.035,
+    2.846,
+    3.305
    ],
    "(224.0, 0.0, 50.0)": [
-    3.417,
-    3.084,
-    4.034
+    3.433,
+    3.107,
+    4.015
    ],
-   "(224.0, 199.0, 50.0)": [
-    3.05,
-    2.961,
-    3.331
+   "(224.0, 193.0, 50.0)": [
+    3.059,
+    2.962,
+    3.317
    ]
   },
   "centre": [
-   4.215,
-   3.81,
-   5.5
+   4.147,
+   3.843,
+   5.467
   ],
   "between": [
-   3.265,
-   3.084,
-   4.034
+   3.273,
+   3.107,
+   4.015
   ],
   "end": [
-   2.906,
-   2.852,
-   3.322
+   2.909,
+   2.846,
+   3.305
   ],
   "weakest": {
    "X": [
     -224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Y": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ],
    "Z": [
     224.0,
-    -151.0,
+    -157.0,
     50.0
    ]
   },
@@ -3524,28 +3524,28 @@
     "X drive": 5.0,
     "Clamp grip": 2.6,
     "Z blocks": 2.5,
-    "X blocks": 2.2,
+    "X blocks": 2.3,
     "Saddle": 1.9,
     "Y beam wall under Y rails": 1.9,
     "Y blocks": 1.7
    },
    "Y": {
     "Y drive": 4.7,
-    "Z rails and lands": 3.9,
-    "Z blocks": 3.6,
-    "Saddle": 3.1,
+    "Z rails and lands": 4.0,
+    "Z blocks": 3.7,
+    "Saddle": 3.2,
     "Clamp grip": 2.6,
     "Bed": 2.3,
-    "Bridge wall under X rails": 2.1,
-    "X blocks": 1.9
+    "Bridge wall under X rails": 1.9,
+    "X blocks": 1.8
    },
    "Z": {
     "Y beam wall under Y rails": 4.5,
     "Z drive": 3.0,
-    "Bridge wall under X rails": 2.9,
-    "Z rails and lands": 2.9,
-    "Columns": 2.5,
-    "Saddle": 2.4,
+    "Z rails and lands": 3.0,
+    "Bridge wall under X rails": 2.8,
+    "Columns": 2.6,
+    "Saddle": 2.5,
     "Bed": 2.0,
     "Y rails and lands": 1.7
    }
@@ -3553,14 +3553,14 @@
   "table_kg": 26.8,
   "modes": [
    {
-    "hz": 90.1,
+    "hz": 89.9,
     "main": "Z slide",
     "tool": "Z"
    },
    {
     "hz": 132.8,
     "main": "bed bar",
-    "tool": "X"
+    "tool": "Y"
    },
    {
     "hz": 133.3,
@@ -3568,21 +3568,21 @@
     "tool": "X"
    },
    {
-    "hz": 149.2,
+    "hz": 148.9,
     "main": "frame",
     "tool": "Y"
    },
    {
-    "hz": 220.5,
-    "main": "frame",
+    "hz": 211.7,
+    "main": "saddle",
     "tool": "X"
    },
    {
-    "hz": 239.8,
+    "hz": 240.1,
     "main": "bed bar",
     "tool": "X"
    }
   ],
-  "stand_hz": 19.9
+  "stand_hz": 19.8
  }
 }
